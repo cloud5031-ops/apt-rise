@@ -3,7 +3,7 @@
  "referenceMonth": "202610",
  "status": "provisional",
  "validationStatus": "valid",
- "generatedAt": "2026-12-01T18:06:39.221049+09:00",
+ "generatedAt": "2026-12-03T00:48:55.730568+09:00",
  "calculationVersion": "v1.1",
  "schemaVersion": "v1.0",
  "includedSidoCodes": [
@@ -147,12 +147,12 @@
   "41830"
  ],
  "failedSggCodes": [],
- "rawTradeCount": 15937,
- "validTradeCount": 15528,
- "cancelledTradeCount": 409,
+ "rawTradeCount": 15941,
+ "validTradeCount": 15526,
+ "cancelledTradeCount": 415,
  "directTradeCount": 548,
- "candidateGroupCount": 8216,
- "filteredOutGroupCount": 7601,
+ "candidateGroupCount": 8215,
+ "filteredOutGroupCount": 7600,
  "items": [
   {
    "apartmentKey": "41173-172",
@@ -1683,6 +1683,40 @@
    "rank": 45
   },
   {
+   "apartmentKey": "41360-119",
+   "aptSeq": "119",
+   "apartmentName": "한강우성",
+   "sidoCode": "41",
+   "sggCode": "41360",
+   "areaGroup": 59.9,
+   "buildYear": 1998,
+   "referenceMonth": "202610",
+   "baselineMedian": 405000000,
+   "currentMedian": 475000000,
+   "riseAmount": 70000000,
+   "riseRate": 17.28,
+   "baselineTradeCount": 13,
+   "currentTradeCount": 3,
+   "confidence": "low",
+   "warnings": [
+    "직거래 포함 이력 존재"
+   ],
+   "region": "41360 와부읍 도곡리",
+   "exactAreas": [
+    59.891
+   ],
+   "baselineFloorMedian": 13,
+   "currentFloorMedian": 7.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 1,
+   "floorMixWarning": false,
+   "directTradeWarning": true,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 59.9,
+   "calculationVersion": "v1.1",
+   "rank": 46
+  },
+  {
    "apartmentKey": "41117-37",
    "aptSeq": "37",
    "apartmentName": "벽적골우성",
@@ -1714,7 +1748,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 46
+   "rank": 47
   },
   {
    "apartmentKey": "41410-35",
@@ -1749,7 +1783,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 41.9,
    "calculationVersion": "v1.1",
-   "rank": 47
+   "rank": 48
   },
   {
    "apartmentKey": "41150-138",
@@ -1781,7 +1815,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 100.0,
    "calculationVersion": "v1.1",
-   "rank": 48
+   "rank": 49
   },
   {
    "apartmentKey": "41595-41590-2173",
@@ -1813,7 +1847,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 75.9,
    "calculationVersion": "v1.1",
-   "rank": 49
+   "rank": 50
   },
   {
    "apartmentKey": "41117-387",
@@ -1849,7 +1883,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 50
+   "rank": 51
   },
   {
    "apartmentKey": "41113-53",
@@ -1881,7 +1915,41 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.6,
    "calculationVersion": "v1.1",
-   "rank": 51
+   "rank": 52
+  },
+  {
+   "apartmentKey": "41360-119",
+   "aptSeq": "119",
+   "apartmentName": "한강우성",
+   "sidoCode": "41",
+   "sggCode": "41360",
+   "areaGroup": 84.9,
+   "buildYear": 1998,
+   "referenceMonth": "202610",
+   "baselineMedian": 489000000,
+   "currentMedian": 570000000,
+   "riseAmount": 81000000,
+   "riseRate": 16.56,
+   "baselineTradeCount": 15,
+   "currentTradeCount": 3,
+   "confidence": "low",
+   "warnings": [
+    "직거래 포함 이력 존재"
+   ],
+   "region": "41360 와부읍 도곡리",
+   "exactAreas": [
+    84.913
+   ],
+   "baselineFloorMedian": 11,
+   "currentFloorMedian": 12.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 1,
+   "floorMixWarning": false,
+   "directTradeWarning": true,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.9,
+   "calculationVersion": "v1.1",
+   "rank": 53
   },
   {
    "apartmentKey": "41360-73",
@@ -1915,41 +1983,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 52
-  },
-  {
-   "apartmentKey": "41360-119",
-   "aptSeq": "119",
-   "apartmentName": "한강우성",
-   "sidoCode": "41",
-   "sggCode": "41360",
-   "areaGroup": 84.9,
-   "buildYear": 1998,
-   "referenceMonth": "202610",
-   "baselineMedian": 489500000.0,
-   "currentMedian": 570000000,
-   "riseAmount": 80500000,
-   "riseRate": 16.45,
-   "baselineTradeCount": 14,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "직거래 포함 이력 존재"
-   ],
-   "region": "41360 와부읍 도곡리",
-   "exactAreas": [
-    84.913
-   ],
-   "baselineFloorMedian": 11.0,
-   "currentFloorMedian": 12.0,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 1,
-   "floorMixWarning": false,
-   "directTradeWarning": true,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 84.9,
-   "calculationVersion": "v1.1",
-   "rank": 53
+   "rank": 54
   },
   {
    "apartmentKey": "41463-488",
@@ -1985,7 +2019,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 54
+   "rank": 55
   },
   {
    "apartmentKey": "41192-216",
@@ -2019,7 +2053,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 41.9,
    "calculationVersion": "v1.1",
-   "rank": 55
+   "rank": 56
   },
   {
    "apartmentKey": "41111-58",
@@ -2053,7 +2087,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 127.2,
    "calculationVersion": "v1.1",
-   "rank": 56
+   "rank": 57
   },
   {
    "apartmentKey": "41173-16",
@@ -2085,7 +2119,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 57
+   "rank": 58
   },
   {
    "apartmentKey": "41595-41590-25",
@@ -2117,7 +2151,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 58
+   "rank": 59
   },
   {
    "apartmentKey": "41595-41590-2172",
@@ -2148,40 +2182,6 @@
    "directTradeWarning": false,
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.7,
-   "calculationVersion": "v1.1",
-   "rank": 59
-  },
-  {
-   "apartmentKey": "41360-119",
-   "aptSeq": "119",
-   "apartmentName": "한강우성",
-   "sidoCode": "41",
-   "sggCode": "41360",
-   "areaGroup": 59.9,
-   "buildYear": 1998,
-   "referenceMonth": "202610",
-   "baselineMedian": 409750000.0,
-   "currentMedian": 475000000,
-   "riseAmount": 65250000,
-   "riseRate": 15.92,
-   "baselineTradeCount": 12,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "직거래 포함 이력 존재"
-   ],
-   "region": "41360 와부읍 도곡리",
-   "exactAreas": [
-    59.891
-   ],
-   "baselineFloorMedian": 13.5,
-   "currentFloorMedian": 7.0,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 1,
-   "floorMixWarning": false,
-   "directTradeWarning": true,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
    "rank": 60
   },
@@ -10615,40 +10615,6 @@
    "rank": 310
   },
   {
-   "apartmentKey": "41135-158",
-   "aptSeq": "158",
-   "apartmentName": "청솔마을(주공9단지)",
-   "sidoCode": "41",
-   "sggCode": "41135",
-   "areaGroup": 36.5,
-   "buildYear": 1995,
-   "referenceMonth": "202610",
-   "baselineMedian": 1050000000,
-   "currentMedian": 1132000000,
-   "riseAmount": 82000000,
-   "riseRate": 7.81,
-   "baselineTradeCount": 11,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "41135 금곡동",
-   "exactAreas": [
-    36.54
-   ],
-   "baselineFloorMedian": 4,
-   "currentFloorMedian": 9,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 36.5,
-   "calculationVersion": "v1.1",
-   "rank": 311
-  },
-  {
    "apartmentKey": "41192-421",
    "aptSeq": "421",
    "apartmentName": "백송마을(동남디아망)",
@@ -10680,7 +10646,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 312
+   "rank": 311
   },
   {
    "apartmentKey": "41370-1006",
@@ -10715,7 +10681,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 313
+   "rank": 312
   },
   {
    "apartmentKey": "41117-336",
@@ -10747,7 +10713,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 314
+   "rank": 313
   },
   {
    "apartmentKey": "41117-47",
@@ -10778,6 +10744,40 @@
    "directTradeWarning": false,
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
+   "calculationVersion": "v1.1",
+   "rank": 314
+  },
+  {
+   "apartmentKey": "41135-158",
+   "aptSeq": "158",
+   "apartmentName": "청솔마을(주공9단지)",
+   "sidoCode": "41",
+   "sggCode": "41135",
+   "areaGroup": 36.5,
+   "buildYear": 1995,
+   "referenceMonth": "202610",
+   "baselineMedian": 1050000000,
+   "currentMedian": 1131000000.0,
+   "riseAmount": 81000000,
+   "riseRate": 7.71,
+   "baselineTradeCount": 11,
+   "currentTradeCount": 4,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "41135 금곡동",
+   "exactAreas": [
+    36.54
+   ],
+   "baselineFloorMedian": 4,
+   "currentFloorMedian": 8.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 36.5,
    "calculationVersion": "v1.1",
    "rank": 315
   },
