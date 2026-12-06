@@ -7,14 +7,23 @@
  "sggCode": "41113",
  "dongName": "서둔동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   47.79,
   49.83
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-07",
+   "priceWon": 345000000,
+   "floor": 5,
+   "exclusiveArea": 49.83,
+   "areaGroup": 50,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-31",
    "priceWon": 324000000,
@@ -1013,20 +1022,11 @@
    "areaGroup": 48,
    "dealType": "중개거래",
    "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-15",
-   "priceWon": 250000000,
-   "floor": 4,
-   "exclusiveArea": 49.83,
-   "areaGroup": 50,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

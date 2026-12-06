@@ -7,14 +7,32 @@
  "sggCode": "41111",
  "dongName": "정자동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   59.97,
   59.99
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-25",
+   "priceWon": 520000000,
+   "floor": 1,
+   "exclusiveArea": 59.97,
+   "areaGroup": 60,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-23",
+   "priceWon": 600000000,
+   "floor": 13,
+   "exclusiveArea": 59.97,
+   "areaGroup": 60,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-27",
    "priceWon": 643000000,
@@ -422,8 +440,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

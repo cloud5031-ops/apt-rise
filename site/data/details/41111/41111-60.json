@@ -7,14 +7,23 @@
  "sggCode": "41111",
  "dongName": "정자동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   59.985,
   59.992
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-07",
+   "priceWon": 570000000,
+   "floor": 1,
+   "exclusiveArea": 59.985,
+   "areaGroup": 60,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-17",
    "priceWon": 710000000,
@@ -1697,47 +1706,11 @@
    "areaGroup": 60,
    "dealType": "중개거래",
    "cancellationStatus": "CANCELLED"
-  },
-  {
-   "contractDate": "2023-11-24",
-   "priceWon": 450000000,
-   "floor": 18,
-   "exclusiveArea": 59.985,
-   "areaGroup": 60,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-17",
-   "priceWon": 450000000,
-   "floor": 5,
-   "exclusiveArea": 59.985,
-   "areaGroup": 60,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-15",
-   "priceWon": 420000000,
-   "floor": 13,
-   "exclusiveArea": 59.985,
-   "areaGroup": 60,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-03",
-   "priceWon": 450000000,
-   "floor": 5,
-   "exclusiveArea": 59.985,
-   "areaGroup": 60,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

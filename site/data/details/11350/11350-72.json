@@ -7,20 +7,64 @@
  "sggCode": "11350",
  "dongName": "하계동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   39.78,
   39.92,
   49.5,
   49.75,
-  54.02,
   59.22,
   59.46,
   59.87
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-16",
+   "priceWon": 790000000,
+   "floor": 11,
+   "exclusiveArea": 49.5,
+   "areaGroup": 50,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-16",
+   "priceWon": 700000000,
+   "floor": 12,
+   "exclusiveArea": 59.22,
+   "areaGroup": 59,
+   "dealType": "직거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-10",
+   "priceWon": 770000000,
+   "floor": 13,
+   "exclusiveArea": 49.75,
+   "areaGroup": 50,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-03",
+   "priceWon": 630000000,
+   "floor": 15,
+   "exclusiveArea": 39.92,
+   "areaGroup": 40,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-02",
+   "priceWon": 800000000,
+   "floor": 15,
+   "exclusiveArea": 49.5,
+   "areaGroup": 50,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-27",
    "priceWon": 780000000,
@@ -2648,20 +2692,11 @@
    "areaGroup": 50,
    "dealType": "중개거래",
    "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-08",
-   "priceWon": 540000000,
-   "floor": 9,
-   "exclusiveArea": 54.02,
-   "areaGroup": 54,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

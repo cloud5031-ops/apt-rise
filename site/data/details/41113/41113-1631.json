@@ -7,8 +7,8 @@
  "sggCode": "41113",
  "dongName": "권선동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   84.764,
@@ -24,6 +24,15 @@
   202.074
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-11",
+   "priceWon": 790000000,
+   "floor": 7,
+   "exclusiveArea": 84.88,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-26",
    "priceWon": 790000000,
@@ -1535,29 +1544,11 @@
    "areaGroup": 85,
    "dealType": "중개거래",
    "cancellationStatus": "CANCELLED"
-  },
-  {
-   "contractDate": "2023-11-13",
-   "priceWon": 820000000,
-   "floor": 10,
-   "exclusiveArea": 123.609,
-   "areaGroup": 124,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-01",
-   "priceWon": 705000000,
-   "floor": 1,
-   "exclusiveArea": 123.609,
-   "areaGroup": 124,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

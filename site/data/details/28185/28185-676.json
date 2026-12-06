@@ -7,8 +7,8 @@
  "sggCode": "28185",
  "dongName": "송도동",
  "referenceMonths": [
-  "202608",
-  "202609"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   84.87,
@@ -21,13 +21,40 @@
  ],
  "transactions": [
   {
+   "contractDate": "2026-11-10",
+   "priceWon": 808000000,
+   "floor": 5,
+   "exclusiveArea": 84.87,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-06",
+   "priceWon": 823000000,
+   "floor": 9,
+   "exclusiveArea": 84.87,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-10-08",
+   "priceWon": 1050000000,
+   "floor": 30,
+   "exclusiveArea": 134.88,
+   "areaGroup": 135,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
    "contractDate": "2026-09-23",
    "priceWon": 1145000000,
    "floor": 22,
    "exclusiveArea": 149.41,
    "areaGroup": 149,
    "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
+   "cancellationStatus": "CANCELLED"
   },
   {
    "contractDate": "2026-09-12",
@@ -202,8 +229,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202310",
-  "endMonth": "202609",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

@@ -7,8 +7,8 @@
  "sggCode": "41135",
  "dongName": "야탑동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   35.28,
@@ -16,6 +16,42 @@
   41.85
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-23",
+   "priceWon": 800000000,
+   "floor": 5,
+   "exclusiveArea": 35.28,
+   "areaGroup": 35,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-13",
+   "priceWon": 840000000,
+   "floor": 15,
+   "exclusiveArea": 41.85,
+   "areaGroup": 42,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-12",
+   "priceWon": 846000000,
+   "floor": 9,
+   "exclusiveArea": 41.85,
+   "areaGroup": 42,
+   "dealType": "직거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-11",
+   "priceWon": 875000000,
+   "floor": 9,
+   "exclusiveArea": 41.85,
+   "areaGroup": 42,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-30",
    "priceWon": 875000000,
@@ -933,20 +969,11 @@
    "areaGroup": 42,
    "dealType": "중개거래",
    "cancellationStatus": "CANCELLED"
-  },
-  {
-   "contractDate": "2023-11-16",
-   "priceWon": 485000000,
-   "floor": 7,
-   "exclusiveArea": 35.28,
-   "areaGroup": 35,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

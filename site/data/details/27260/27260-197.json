@@ -7,8 +7,8 @@
  "sggCode": "27260",
  "dongName": "신매동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   59.75,
@@ -17,6 +17,24 @@
   84.98
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-05",
+   "priceWon": 175000000,
+   "floor": 11,
+   "exclusiveArea": 59.88,
+   "areaGroup": 60,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-05",
+   "priceWon": 157000000,
+   "floor": 5,
+   "exclusiveArea": 59.75,
+   "areaGroup": 60,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-20",
    "priceWon": 198000000,
@@ -96,7 +114,7 @@
    "exclusiveArea": 84.98,
    "areaGroup": 85,
    "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
+   "cancellationStatus": "CANCELLED"
   },
   {
    "contractDate": "2026-07-31",
@@ -145,8 +163,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

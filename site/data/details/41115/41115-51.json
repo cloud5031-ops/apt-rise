@@ -7,12 +7,13 @@
  "sggCode": "41115",
  "dongName": "인계동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   41.72,
   41.85,
+  42.07,
   42.17,
   52.68,
   55.27,
@@ -20,6 +21,15 @@
   82.71
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-10",
+   "priceWon": 244000000,
+   "floor": 8,
+   "exclusiveArea": 42.07,
+   "areaGroup": 42,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-30",
    "priceWon": 185000000,
@@ -175,8 +185,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

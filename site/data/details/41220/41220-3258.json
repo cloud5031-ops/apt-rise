@@ -7,8 +7,8 @@
  "sggCode": "41220",
  "dongName": "동삭동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   59.1594,
@@ -19,6 +19,33 @@
   98.7607
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-27",
+   "priceWon": 387000000,
+   "floor": 9,
+   "exclusiveArea": 72.6417,
+   "areaGroup": 73,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-17",
+   "priceWon": 260000000,
+   "floor": 23,
+   "exclusiveArea": 59.5152,
+   "areaGroup": 60,
+   "dealType": "직거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-06",
+   "priceWon": 405000000,
+   "floor": 17,
+   "exclusiveArea": 84.5289,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "CANCELLED"
+  },
   {
    "contractDate": "2026-10-24",
    "priceWon": 405000000,
@@ -219,8 +246,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

@@ -7,14 +7,23 @@
  "sggCode": "11500",
  "dongName": "등촌동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   37.67,
   58.14
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-12",
+   "priceWon": 1128000000,
+   "floor": 13,
+   "exclusiveArea": 58.14,
+   "areaGroup": 58,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-31",
    "priceWon": 815000000,
@@ -1517,20 +1526,11 @@
    "areaGroup": 58,
    "dealType": "중개거래",
    "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-25",
-   "priceWon": 640000000,
-   "floor": 10,
-   "exclusiveArea": 58.14,
-   "areaGroup": 58,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

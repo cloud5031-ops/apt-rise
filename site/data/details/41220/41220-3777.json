@@ -7,8 +7,8 @@
  "sggCode": "41220",
  "dongName": "동삭동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   59.9892,
@@ -17,10 +17,56 @@
   74.9946,
   84.9807,
   84.9953,
+  97.9855,
   97.9935,
   99.9867
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-18",
+   "priceWon": 470000000,
+   "floor": 22,
+   "exclusiveArea": 84.9807,
+   "areaGroup": 85,
+   "dealType": "직거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-08",
+   "priceWon": 787000000,
+   "floor": 12,
+   "exclusiveArea": 84.9807,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-07",
+   "priceWon": 800000000,
+   "floor": 25,
+   "exclusiveArea": 84.9953,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-02",
+   "priceWon": 678000000,
+   "floor": 22,
+   "exclusiveArea": 59.9965,
+   "areaGroup": 60,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-01",
+   "priceWon": 775000000,
+   "floor": 4,
+   "exclusiveArea": 97.9855,
+   "areaGroup": 98,
+   "dealType": "직거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-31",
    "priceWon": 880000000,
@@ -653,8 +699,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

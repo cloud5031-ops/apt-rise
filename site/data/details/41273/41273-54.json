@@ -7,17 +7,45 @@
  "sggCode": "41273",
  "dongName": "초지동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   74.35,
   84.96,
   101.99,
+  108.74,
   118.96,
   142.78
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-27",
+   "priceWon": 490000000,
+   "floor": 11,
+   "exclusiveArea": 84.96,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-17",
+   "priceWon": 550000000,
+   "floor": 15,
+   "exclusiveArea": 108.74,
+   "areaGroup": 109,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-09",
+   "priceWon": 630000000,
+   "floor": 14,
+   "exclusiveArea": 142.78,
+   "areaGroup": 143,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-22",
    "priceWon": 495000000,
@@ -290,8 +318,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": false
  },

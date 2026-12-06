@@ -7,11 +7,12 @@
  "sggCode": "26140",
  "dongName": "서대신동1가",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   39.9303,
+  59.879,
   74.6135,
   84.6518,
   84.6565,
@@ -20,6 +21,33 @@
   102.7921
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-29",
+   "priceWon": 227600000,
+   "floor": 7,
+   "exclusiveArea": 39.9303,
+   "areaGroup": 40,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-28",
+   "priceWon": 518000000,
+   "floor": 17,
+   "exclusiveArea": 59.879,
+   "areaGroup": 60,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-03",
+   "priceWon": 568000000,
+   "floor": 20,
+   "exclusiveArea": 84.9404,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-10",
    "priceWon": 640000000,
@@ -175,8 +203,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": false
  },

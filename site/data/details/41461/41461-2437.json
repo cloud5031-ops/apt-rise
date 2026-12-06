@@ -7,8 +7,8 @@
  "sggCode": "41461",
  "dongName": "역북동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   59.9611,
@@ -22,6 +22,15 @@
   84.996
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-11",
+   "priceWon": 630000000,
+   "floor": 1,
+   "exclusiveArea": 84.9882,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-31",
    "priceWon": 635000000,
@@ -2226,47 +2235,11 @@
    "areaGroup": 60,
    "dealType": "중개거래",
    "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-21",
-   "priceWon": 520000000,
-   "floor": 5,
-   "exclusiveArea": 75.5133,
-   "areaGroup": 76,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-18",
-   "priceWon": 465000000,
-   "floor": 18,
-   "exclusiveArea": 59.9809,
-   "areaGroup": 60,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-18",
-   "priceWon": 460000000,
-   "floor": 7,
-   "exclusiveArea": 59.9809,
-   "areaGroup": 60,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-01",
-   "priceWon": 500000000,
-   "floor": 21,
-   "exclusiveArea": 59.9809,
-   "areaGroup": 60,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

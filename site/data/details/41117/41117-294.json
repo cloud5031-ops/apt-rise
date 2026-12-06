@@ -7,17 +7,27 @@
  "sggCode": "41117",
  "dongName": "하동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   59.73,
   59.89,
   59.92,
   74.78,
+  84.82,
   84.98
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-21",
+   "priceWon": 1150000000,
+   "floor": 16,
+   "exclusiveArea": 84.82,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-31",
    "priceWon": 878000000,
@@ -155,8 +165,8 @@
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

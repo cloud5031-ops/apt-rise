@@ -7,14 +7,32 @@
  "sggCode": "11440",
  "dongName": "상암동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   84.84,
   84.94
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-27",
+   "priceWon": 1420000000,
+   "floor": 13,
+   "exclusiveArea": 84.84,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-23",
+   "priceWon": 1500000000,
+   "floor": 10,
+   "exclusiveArea": 84.94,
+   "areaGroup": 85,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-29",
    "priceWon": 1400000000,
@@ -518,20 +536,11 @@
    "areaGroup": 85,
    "dealType": "중개거래",
    "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-23",
-   "priceWon": 1070000000,
-   "floor": 10,
-   "exclusiveArea": 84.84,
-   "areaGroup": 85,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

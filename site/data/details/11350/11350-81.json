@@ -7,8 +7,8 @@
  "sggCode": "11350",
  "dongName": "하계동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   27.0,
@@ -16,6 +16,15 @@
   44.52
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-16",
+   "priceWon": 400000000,
+   "floor": 12,
+   "exclusiveArea": 27.0,
+   "areaGroup": 27,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-24",
    "priceWon": 225000000,
@@ -1446,20 +1455,11 @@
    "areaGroup": 27,
    "dealType": "중개거래",
    "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-10",
-   "priceWon": 270000000,
-   "floor": 2,
-   "exclusiveArea": 27.0,
-   "areaGroup": 27,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

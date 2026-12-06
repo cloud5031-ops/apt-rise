@@ -7,8 +7,8 @@
  "sggCode": "11545",
  "dongName": "독산동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   38.64,
@@ -19,6 +19,15 @@
   84.79
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-23",
+   "priceWon": 550000000,
+   "floor": 2,
+   "exclusiveArea": 44.89,
+   "areaGroup": 45,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-24",
    "priceWon": 525000000,
@@ -1107,20 +1116,11 @@
    "areaGroup": 39,
    "dealType": "중개거래",
    "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-27",
-   "priceWon": 300000000,
-   "floor": 1,
-   "exclusiveArea": 38.64,
-   "areaGroup": 39,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },
