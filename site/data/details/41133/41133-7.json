@@ -7,8 +7,8 @@
  "sggCode": "41133",
  "dongName": "은행동",
  "referenceMonths": [
-  "202609",
-  "202610"
+  "202610",
+  "202611"
  ],
  "availableAreas": [
   29.25,
@@ -25,6 +25,33 @@
   83.82
  ],
  "transactions": [
+  {
+   "contractDate": "2026-11-27",
+   "priceWon": 450000000,
+   "floor": 5,
+   "exclusiveArea": 29.25,
+   "areaGroup": 29,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-22",
+   "priceWon": 619700000,
+   "floor": 3,
+   "exclusiveArea": 29.25,
+   "areaGroup": 29,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
+  {
+   "contractDate": "2026-11-18",
+   "priceWon": 1140000000,
+   "floor": 13,
+   "exclusiveArea": 83.82,
+   "areaGroup": 84,
+   "dealType": "중개거래",
+   "cancellationStatus": "COMPLETED"
+  },
   {
    "contractDate": "2026-10-29",
    "priceWon": 950000000,
@@ -2175,29 +2202,11 @@
    "areaGroup": 55,
    "dealType": "중개거래",
    "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-17",
-   "priceWon": 335000000,
-   "floor": 4,
-   "exclusiveArea": 29.25,
-   "areaGroup": 29,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
-  },
-  {
-   "contractDate": "2023-11-11",
-   "priceWon": 440000000,
-   "floor": 1,
-   "exclusiveArea": 39.15,
-   "areaGroup": 39,
-   "dealType": "중개거래",
-   "cancellationStatus": "COMPLETED"
   }
  ],
  "historyCoverage": {
-  "startMonth": "202311",
-  "endMonth": "202610",
+  "startMonth": "202312",
+  "endMonth": "202611",
   "months": 36,
   "complete": true
  },

@@ -3,7 +3,7 @@
  "referenceMonth": "202610",
  "status": "stable",
  "validationStatus": "valid",
- "generatedAt": "2026-12-09T13:19:02.082870+09:00",
+ "generatedAt": "2026-12-10T17:26:23.466834+09:00",
  "calculationVersion": "v1.1",
  "schemaVersion": "v1.0",
  "includedSidoCodes": [
@@ -147,9 +147,9 @@
   "41830"
  ],
  "failedSggCodes": [],
- "rawTradeCount": 16034,
- "validTradeCount": 15569,
- "cancelledTradeCount": 465,
+ "rawTradeCount": 16036,
+ "validTradeCount": 15566,
+ "cancelledTradeCount": 470,
  "directTradeCount": 553,
  "candidateGroupCount": 8243,
  "filteredOutGroupCount": 7627,
@@ -1020,6 +1020,38 @@
    "rank": 25
   },
   {
+   "apartmentKey": "41595-41590-2250",
+   "aptSeq": "41590-2250",
+   "apartmentName": "서동탄역양우내안애",
+   "sidoCode": "41",
+   "sggCode": "41595",
+   "areaGroup": 56.0,
+   "buildYear": 2023,
+   "referenceMonth": "202610",
+   "baselineMedian": 468500000,
+   "currentMedian": 559000000,
+   "riseAmount": 90500000,
+   "riseRate": 19.32,
+   "baselineTradeCount": 13,
+   "currentTradeCount": 5,
+   "confidence": "high",
+   "warnings": [],
+   "region": "41595 능동",
+   "exactAreas": [
+    55.98
+   ],
+   "baselineFloorMedian": 11,
+   "currentFloorMedian": 13,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 56.0,
+   "calculationVersion": "v1.1",
+   "rank": 26
+  },
+  {
    "apartmentKey": "41117-286",
    "aptSeq": "286",
    "apartmentName": "래미안영통마크원2단지",
@@ -1049,7 +1081,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 26
+   "rank": 27
   },
   {
    "apartmentKey": "41410-70",
@@ -1080,38 +1112,6 @@
    "directTradeWarning": false,
    "compositionWarning": false,
    "exclusiveAreaGroup": 58.6,
-   "calculationVersion": "v1.1",
-   "rank": 27
-  },
-  {
-   "apartmentKey": "41595-41590-2250",
-   "aptSeq": "41590-2250",
-   "apartmentName": "서동탄역양우내안애",
-   "sidoCode": "41",
-   "sggCode": "41595",
-   "areaGroup": 56.0,
-   "buildYear": 2023,
-   "referenceMonth": "202610",
-   "baselineMedian": 469250000.0,
-   "currentMedian": 559000000,
-   "riseAmount": 89750000,
-   "riseRate": 19.13,
-   "baselineTradeCount": 14,
-   "currentTradeCount": 5,
-   "confidence": "high",
-   "warnings": [],
-   "region": "41595 능동",
-   "exactAreas": [
-    55.98
-   ],
-   "baselineFloorMedian": 11.0,
-   "currentFloorMedian": 13,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 56.0,
    "calculationVersion": "v1.1",
    "rank": 28
   },
@@ -9465,6 +9465,38 @@
    "rank": 276
   },
   {
+   "apartmentKey": "41370-859",
+   "aptSeq": "859",
+   "apartmentName": "서동탄역더샵파크시티",
+   "sidoCode": "41",
+   "sggCode": "41370",
+   "areaGroup": 74.7,
+   "buildYear": 2019,
+   "referenceMonth": "202610",
+   "baselineMedian": 600000000,
+   "currentMedian": 650000000,
+   "riseAmount": 50000000,
+   "riseRate": 8.33,
+   "baselineTradeCount": 19,
+   "currentTradeCount": 3,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "41370 외삼미동",
+   "exactAreas": [
+    74.6784
+   ],
+   "baselineFloorMedian": 12,
+   "currentFloorMedian": 6,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 74.7,
+   "calculationVersion": "v1.1",
+   "rank": 277
+  },
+  {
    "apartmentKey": "41450-221",
    "aptSeq": "221",
    "apartmentName": "하남풍산아이파크(1단지)",
@@ -9498,7 +9530,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 277
+   "rank": 278
   },
   {
    "apartmentKey": "41595-41590-1786",
@@ -9535,7 +9567,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 278
+   "rank": 279
   },
   {
    "apartmentKey": "28275-28260-4679",
@@ -9570,7 +9602,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 279
+   "rank": 280
   },
   {
    "apartmentKey": "41117-234",
@@ -9605,7 +9637,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 280
+   "rank": 281
   },
   {
    "apartmentKey": "41591-41590-1787",
@@ -9641,7 +9673,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 281
+   "rank": 282
   },
   {
    "apartmentKey": "41465-117",
@@ -9673,7 +9705,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 282
+   "rank": 283
   },
   {
    "apartmentKey": "41111-31",
@@ -9705,7 +9737,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 283
+   "rank": 284
   },
   {
    "apartmentKey": "41410-89",
@@ -9737,7 +9769,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 42.8,
    "calculationVersion": "v1.1",
-   "rank": 284
+   "rank": 285
   },
   {
    "apartmentKey": "41173-81",
@@ -9769,7 +9801,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 285
+   "rank": 286
   },
   {
    "apartmentKey": "41117-294",
@@ -9804,7 +9836,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 286
+   "rank": 287
   },
   {
    "apartmentKey": "41465-8",
@@ -9836,7 +9868,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 287
+   "rank": 288
   },
   {
    "apartmentKey": "41117-65",
@@ -9868,7 +9900,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.8,
    "calculationVersion": "v1.1",
-   "rank": 288
+   "rank": 289
   },
   {
    "apartmentKey": "41595-41590-63",
@@ -9900,7 +9932,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 97.1,
    "calculationVersion": "v1.1",
-   "rank": 289
+   "rank": 290
   },
   {
    "apartmentKey": "41480-1773",
@@ -9935,7 +9967,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 290
+   "rank": 291
   },
   {
    "apartmentKey": "41597-41590-1025",
@@ -9969,7 +10001,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 291
+   "rank": 292
   },
   {
    "apartmentKey": "41113-8",
@@ -10001,7 +10033,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 292
+   "rank": 293
   },
   {
    "apartmentKey": "41360-20",
@@ -10036,7 +10068,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 293
+   "rank": 294
   },
   {
    "apartmentKey": "41117-52",
@@ -10071,7 +10103,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 294
+   "rank": 295
   },
   {
    "apartmentKey": "41117-385",
@@ -10103,7 +10135,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 295
+   "rank": 296
   },
   {
    "apartmentKey": "41173-115",
@@ -10137,7 +10169,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 34.4,
    "calculationVersion": "v1.1",
-   "rank": 296
+   "rank": 297
   },
   {
    "apartmentKey": "41360-3219",
@@ -10172,7 +10204,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.3,
    "calculationVersion": "v1.1",
-   "rank": 297
+   "rank": 298
   },
   {
    "apartmentKey": "41461-2422",
@@ -10204,7 +10236,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 83.8,
    "calculationVersion": "v1.1",
-   "rank": 298
+   "rank": 299
   },
   {
    "apartmentKey": "41117-19",
@@ -10239,7 +10271,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 299
+   "rank": 300
   },
   {
    "apartmentKey": "41117-69",
@@ -10273,7 +10305,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 300
+   "rank": 301
   },
   {
    "apartmentKey": "41463-55",
@@ -10305,7 +10337,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.9,
    "calculationVersion": "v1.1",
-   "rank": 301
+   "rank": 302
   },
   {
    "apartmentKey": "41192-312",
@@ -10339,7 +10371,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 121.2,
    "calculationVersion": "v1.1",
-   "rank": 302
+   "rank": 303
   },
   {
    "apartmentKey": "41610-6089",
@@ -10375,7 +10407,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 303
+   "rank": 304
   },
   {
    "apartmentKey": "41360-18",
@@ -10410,7 +10442,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 304
+   "rank": 305
   },
   {
    "apartmentKey": "41360-3231",
@@ -10444,38 +10476,6 @@
    "directTradeWarning": false,
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
-   "calculationVersion": "v1.1",
-   "rank": 305
-  },
-  {
-   "apartmentKey": "41370-859",
-   "aptSeq": "859",
-   "apartmentName": "서동탄역더샵파크시티",
-   "sidoCode": "41",
-   "sggCode": "41370",
-   "areaGroup": 74.7,
-   "buildYear": 2019,
-   "referenceMonth": "202610",
-   "baselineMedian": 600000000,
-   "currentMedian": 647500000.0,
-   "riseAmount": 47500000,
-   "riseRate": 7.92,
-   "baselineTradeCount": 19,
-   "currentTradeCount": 4,
-   "confidence": "medium",
-   "warnings": [],
-   "region": "41370 외삼미동",
-   "exactAreas": [
-    74.6784
-   ],
-   "baselineFloorMedian": 12,
-   "currentFloorMedian": 12.0,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 74.7,
    "calculationVersion": "v1.1",
    "rank": 306
   },
