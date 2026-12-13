@@ -3,7 +3,7 @@
  "referenceMonth": "202611",
  "status": "provisional",
  "validationStatus": "valid",
- "generatedAt": "2026-12-06T09:23:36.385111+09:00",
+ "generatedAt": "2026-12-13T17:04:28.857367+09:00",
  "calculationVersion": "v1.1",
  "schemaVersion": "v1.0",
  "includedSidoCodes": [
@@ -88,13 +88,47 @@
   "31710"
  ],
  "failedSggCodes": [],
- "rawTradeCount": 5137,
- "validTradeCount": 5014,
- "cancelledTradeCount": 123,
- "directTradeCount": 370,
- "candidateGroupCount": 3392,
- "filteredOutGroupCount": 3345,
+ "rawTradeCount": 5445,
+ "validTradeCount": 5295,
+ "cancelledTradeCount": 150,
+ "directTradeCount": 379,
+ "candidateGroupCount": 3555,
+ "filteredOutGroupCount": 3505,
  "items": [
+  {
+   "apartmentKey": "27290-162",
+   "aptSeq": "162",
+   "apartmentName": "나래마을",
+   "sidoCode": "27",
+   "sggCode": "27290",
+   "areaGroup": 84.7,
+   "buildYear": 1997,
+   "referenceMonth": "202611",
+   "baselineMedian": 168500000.0,
+   "currentMedian": 222500000.0,
+   "riseAmount": 54000000,
+   "riseRate": 32.05,
+   "baselineTradeCount": 4,
+   "currentTradeCount": 2,
+   "confidence": "low",
+   "warnings": [
+    "20% 이상 급변동"
+   ],
+   "region": "27290 도원동",
+   "exactAreas": [
+    84.71
+   ],
+   "baselineFloorMedian": 15.5,
+   "currentFloorMedian": 17.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.7,
+   "calculationVersion": "v1.1",
+   "rank": 1
+  },
   {
    "apartmentKey": "30170-88",
    "aptSeq": "88",
@@ -127,7 +161,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 62.1,
    "calculationVersion": "v1.1",
-   "rank": 1
+   "rank": 2
   },
   {
    "apartmentKey": "26350-137",
@@ -161,7 +195,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.2,
    "calculationVersion": "v1.1",
-   "rank": 2
+   "rank": 3
   },
   {
    "apartmentKey": "30170-1153",
@@ -196,7 +230,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 65.9,
    "calculationVersion": "v1.1",
-   "rank": 3
+   "rank": 4
   },
   {
    "apartmentKey": "26380-1854",
@@ -232,7 +266,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 4
+   "rank": 5
   },
   {
    "apartmentKey": "31140-144",
@@ -265,40 +299,6 @@
    "directTradeWarning": false,
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
-   "calculationVersion": "v1.1",
-   "rank": 5
-  },
-  {
-   "apartmentKey": "30170-77",
-   "aptSeq": "77",
-   "apartmentName": "꿈나무",
-   "sidoCode": "30",
-   "sggCode": "30170",
-   "areaGroup": 70.5,
-   "buildYear": 1994,
-   "referenceMonth": "202611",
-   "baselineMedian": 399500000.0,
-   "currentMedian": 455000000,
-   "riseAmount": 55500000,
-   "riseRate": 13.89,
-   "baselineTradeCount": 4,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "직거래 포함 이력 존재"
-   ],
-   "region": "30170 둔산동",
-   "exactAreas": [
-    70.55
-   ],
-   "baselineFloorMedian": 6.5,
-   "currentFloorMedian": 7,
-   "baselineDirectTradeCount": 2,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": true,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 70.5,
    "calculationVersion": "v1.1",
    "rank": 6
   },
@@ -338,6 +338,38 @@
    "rank": 7
   },
   {
+   "apartmentKey": "26350-120",
+   "aptSeq": "120",
+   "apartmentName": "두산2",
+   "sidoCode": "26",
+   "sggCode": "26350",
+   "areaGroup": 59.9,
+   "buildYear": 1996,
+   "referenceMonth": "202611",
+   "baselineMedian": 404000000.0,
+   "currentMedian": 455000000,
+   "riseAmount": 51000000,
+   "riseRate": 12.62,
+   "baselineTradeCount": 2,
+   "currentTradeCount": 3,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "26350 좌동",
+   "exactAreas": [
+    59.94
+   ],
+   "baselineFloorMedian": 10.0,
+   "currentFloorMedian": 15,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 59.9,
+   "calculationVersion": "v1.1",
+   "rank": 8
+  },
+  {
    "apartmentKey": "31170-694",
    "aptSeq": "694",
    "apartmentName": "서부성원상떼빌",
@@ -368,40 +400,6 @@
    "directTradeWarning": true,
    "compositionWarning": true,
    "exclusiveAreaGroup": 79.2,
-   "calculationVersion": "v1.1",
-   "rank": 8
-  },
-  {
-   "apartmentKey": "26350-120",
-   "aptSeq": "120",
-   "apartmentName": "두산2",
-   "sidoCode": "26",
-   "sggCode": "26350",
-   "areaGroup": 59.9,
-   "buildYear": 1996,
-   "referenceMonth": "202611",
-   "baselineMedian": 404000000.0,
-   "currentMedian": 449500000.0,
-   "riseAmount": 45500000,
-   "riseRate": 11.26,
-   "baselineTradeCount": 2,
-   "currentTradeCount": 2,
-   "confidence": "low",
-   "warnings": [
-    "비교/기준 기간 거래량 모두 최소 조건(2건)"
-   ],
-   "region": "26350 좌동",
-   "exactAreas": [
-    59.94
-   ],
-   "baselineFloorMedian": 10.0,
-   "currentFloorMedian": 14.5,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
    "rank": 9
   },
@@ -618,6 +616,38 @@
    "rank": 15
   },
   {
+   "apartmentKey": "27140-2178",
+   "aptSeq": "2178",
+   "apartmentName": "안심역코오롱하늘채",
+   "sidoCode": "27",
+   "sggCode": "27140",
+   "areaGroup": 84.8,
+   "buildYear": 2017,
+   "referenceMonth": "202611",
+   "baselineMedian": 390000000.0,
+   "currentMedian": 429000000.0,
+   "riseAmount": 39000000,
+   "riseRate": 10.0,
+   "baselineTradeCount": 8,
+   "currentTradeCount": 2,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "27140 괴전동",
+   "exactAreas": [
+    84.7718
+   ],
+   "baselineFloorMedian": 16.0,
+   "currentFloorMedian": 18.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 84.8,
+   "calculationVersion": "v1.1",
+   "rank": 16
+  },
+  {
    "apartmentKey": "26230-65",
    "aptSeq": "65",
    "apartmentName": "현대1차",
@@ -647,7 +677,41 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 16
+   "rank": 17
+  },
+  {
+   "apartmentKey": "30170-105",
+   "aptSeq": "105",
+   "apartmentName": "황실타운",
+   "sidoCode": "30",
+   "sggCode": "30170",
+   "areaGroup": 84.9,
+   "buildYear": 1994,
+   "referenceMonth": "202611",
+   "baselineMedian": 459000000.0,
+   "currentMedian": 502000000.0,
+   "riseAmount": 43000000,
+   "riseRate": 9.37,
+   "baselineTradeCount": 22,
+   "currentTradeCount": 4,
+   "confidence": "low",
+   "warnings": [
+    "직거래 포함 이력 존재"
+   ],
+   "region": "30170 월평동",
+   "exactAreas": [
+    84.93
+   ],
+   "baselineFloorMedian": 8.0,
+   "currentFloorMedian": 8.0,
+   "baselineDirectTradeCount": 2,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": true,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.9,
+   "calculationVersion": "v1.1",
+   "rank": 18
   },
   {
    "apartmentKey": "26290-38",
@@ -679,41 +743,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 17
-  },
-  {
-   "apartmentKey": "30170-105",
-   "aptSeq": "105",
-   "apartmentName": "황실타운",
-   "sidoCode": "30",
-   "sggCode": "30170",
-   "areaGroup": 84.9,
-   "buildYear": 1994,
-   "referenceMonth": "202611",
-   "baselineMedian": 460000000,
-   "currentMedian": 502000000.0,
-   "riseAmount": 42000000,
-   "riseRate": 9.13,
-   "baselineTradeCount": 23,
-   "currentTradeCount": 4,
-   "confidence": "low",
-   "warnings": [
-    "직거래 포함 이력 존재"
-   ],
-   "region": "30170 월평동",
-   "exactAreas": [
-    84.93
-   ],
-   "baselineFloorMedian": 9,
-   "currentFloorMedian": 8.0,
-   "baselineDirectTradeCount": 2,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": true,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 84.9,
-   "calculationVersion": "v1.1",
-   "rank": 18
+   "rank": 19
   },
   {
    "apartmentKey": "30170-79",
@@ -747,7 +777,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 19
+   "rank": 20
   },
   {
    "apartmentKey": "30200-21",
@@ -781,7 +811,39 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 20
+   "rank": 21
+  },
+  {
+   "apartmentKey": "30200-700",
+   "aptSeq": "700",
+   "apartmentName": "도룡에스케이뷰",
+   "sidoCode": "30",
+   "sggCode": "30200",
+   "areaGroup": 85.0,
+   "buildYear": 2018,
+   "referenceMonth": "202611",
+   "baselineMedian": 1220000000,
+   "currentMedian": 1325000000.0,
+   "riseAmount": 105000000,
+   "riseRate": 8.61,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 2,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "30200 도룡동",
+   "exactAreas": [
+    84.9944
+   ],
+   "baselineFloorMedian": 7,
+   "currentFloorMedian": 11.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 85.0,
+   "calculationVersion": "v1.1",
+   "rank": 22
   },
   {
    "apartmentKey": "30170-82",
@@ -815,7 +877,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 75.4,
    "calculationVersion": "v1.1",
-   "rank": 21
+   "rank": 23
   },
   {
    "apartmentKey": "30170-43",
@@ -849,7 +911,41 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 137.3,
    "calculationVersion": "v1.1",
-   "rank": 22
+   "rank": 24
+  },
+  {
+   "apartmentKey": "27140-2295",
+   "aptSeq": "2295",
+   "apartmentName": "대구 파라곤 프레스티지",
+   "sidoCode": "27",
+   "sggCode": "27140",
+   "areaGroup": 84.8,
+   "buildYear": 2023,
+   "referenceMonth": "202611",
+   "baselineMedian": 435000000.0,
+   "currentMedian": 470000000,
+   "riseAmount": 35000000,
+   "riseRate": 8.05,
+   "baselineTradeCount": 4,
+   "currentTradeCount": 3,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "27140 율암동",
+   "exactAreas": [
+    84.8406
+   ],
+   "baselineFloorMedian": 12.5,
+   "currentFloorMedian": 16,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.8,
+   "calculationVersion": "v1.1",
+   "rank": 25
   },
   {
    "apartmentKey": "27260-1496",
@@ -861,11 +957,11 @@
    "buildYear": 2019,
    "referenceMonth": "202611",
    "baselineMedian": 610000000,
-   "currentMedian": 659000000.0,
-   "riseAmount": 49000000,
-   "riseRate": 8.03,
+   "currentMedian": 658000000,
+   "riseAmount": 48000000,
+   "riseRate": 7.87,
    "baselineTradeCount": 3,
-   "currentTradeCount": 2,
+   "currentTradeCount": 3,
    "confidence": "low",
    "warnings": [
     "층수 차이(8층 이상 또는 구간 차이)"
@@ -875,7 +971,7 @@
     59.9431
    ],
    "baselineFloorMedian": 13,
-   "currentFloorMedian": 23.5,
+   "currentFloorMedian": 20,
    "baselineDirectTradeCount": 0,
    "currentDirectTradeCount": 0,
    "floorMixWarning": true,
@@ -883,7 +979,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 23
+   "rank": 26
   },
   {
    "apartmentKey": "27140-2234",
@@ -915,7 +1011,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 24
+   "rank": 27
   },
   {
    "apartmentKey": "26230-2657",
@@ -949,7 +1045,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.1,
    "calculationVersion": "v1.1",
-   "rank": 25
+   "rank": 28
   },
   {
    "apartmentKey": "27260-53",
@@ -984,7 +1080,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 26
+   "rank": 29
   },
   {
    "apartmentKey": "26500-2455",
@@ -1018,7 +1114,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.1,
    "calculationVersion": "v1.1",
-   "rank": 27
+   "rank": 30
   },
   {
    "apartmentKey": "26320-1738",
@@ -1052,7 +1148,78 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 28
+   "rank": 31
+  },
+  {
+   "apartmentKey": "26290-4786",
+   "aptSeq": "4786",
+   "apartmentName": "롯데캐슬인피니엘",
+   "sidoCode": "26",
+   "sggCode": "26290",
+   "areaGroup": 60.0,
+   "buildYear": 2026,
+   "referenceMonth": "202611",
+   "baselineMedian": 560000000.0,
+   "currentMedian": 598000000,
+   "riseAmount": 38000000,
+   "riseRate": 6.79,
+   "baselineTradeCount": 48,
+   "currentTradeCount": 5,
+   "confidence": "medium",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)",
+    "서로 다른 세부 전용면적 혼합",
+    "직거래 포함 이력 존재"
+   ],
+   "region": "26290 문현동",
+   "exactAreas": [
+    59.9664,
+    59.9665
+   ],
+   "baselineFloorMedian": 15.5,
+   "currentFloorMedian": 13,
+   "baselineDirectTradeCount": 4,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": true,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 60.0,
+   "calculationVersion": "v1.1",
+   "rank": 32
+  },
+  {
+   "apartmentKey": "30170-43",
+   "aptSeq": "43",
+   "apartmentName": "가람",
+   "sidoCode": "30",
+   "sggCode": "30170",
+   "areaGroup": 122.7,
+   "buildYear": 1991,
+   "referenceMonth": "202611",
+   "baselineMedian": 850000000,
+   "currentMedian": 907500000.0,
+   "riseAmount": 57500000,
+   "riseRate": 6.76,
+   "baselineTradeCount": 5,
+   "currentTradeCount": 2,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "30170 둔산동",
+   "exactAreas": [
+    122.73
+   ],
+   "baselineFloorMedian": 4,
+   "currentFloorMedian": 7.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 122.7,
+   "calculationVersion": "v1.1",
+   "rank": 33
   },
   {
    "apartmentKey": "30170-85",
@@ -1086,7 +1253,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 101.8,
    "calculationVersion": "v1.1",
-   "rank": 29
+   "rank": 34
   },
   {
    "apartmentKey": "30170-76",
@@ -1120,7 +1287,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 30
+   "rank": 35
   },
   {
    "apartmentKey": "30170-84",
@@ -1154,7 +1321,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 31
+   "rank": 36
   },
   {
    "apartmentKey": "30170-79",
@@ -1166,19 +1333,19 @@
    "buildYear": 1994,
    "referenceMonth": "202611",
    "baselineMedian": 480000000,
-   "currentMedian": 510000000,
+   "currentMedian": 510000000.0,
    "riseAmount": 30000000,
    "riseRate": 6.25,
    "baselineTradeCount": 5,
-   "currentTradeCount": 3,
-   "confidence": "medium",
+   "currentTradeCount": 6,
+   "confidence": "high",
    "warnings": [],
    "region": "30170 둔산동",
    "exactAreas": [
     70.55
    ],
    "baselineFloorMedian": 9,
-   "currentFloorMedian": 9,
+   "currentFloorMedian": 10.0,
    "baselineDirectTradeCount": 0,
    "currentDirectTradeCount": 0,
    "floorMixWarning": false,
@@ -1186,7 +1353,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 70.5,
    "calculationVersion": "v1.1",
-   "rank": 32
+   "rank": 37
   },
   {
    "apartmentKey": "27260-1605",
@@ -1221,7 +1388,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 33
+   "rank": 38
   },
   {
    "apartmentKey": "26320-61",
@@ -1255,7 +1422,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 34
+   "rank": 39
   },
   {
    "apartmentKey": "27110-339",
@@ -1289,76 +1456,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 35
-  },
-  {
-   "apartmentKey": "30170-1175",
-   "aptSeq": "1175",
-   "apartmentName": "e편한세상둔산2단지",
-   "sidoCode": "30",
-   "sggCode": "30170",
-   "areaGroup": 84.9,
-   "buildYear": 2020,
-   "referenceMonth": "202611",
-   "baselineMedian": 850000000,
-   "currentMedian": 900000000,
-   "riseAmount": 50000000,
-   "riseRate": 5.88,
-   "baselineTradeCount": 7,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "30170 탄방동",
-   "exactAreas": [
-    84.8747
-   ],
-   "baselineFloorMedian": 11,
-   "currentFloorMedian": 19,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 84.9,
-   "calculationVersion": "v1.1",
-   "rank": 36
-  },
-  {
-   "apartmentKey": "30140-1252",
-   "aptSeq": "1252",
-   "apartmentName": "목동더샵리슈빌",
-   "sidoCode": "30",
-   "sggCode": "30140",
-   "areaGroup": 85.0,
-   "buildYear": 2022,
-   "referenceMonth": "202611",
-   "baselineMedian": 673500000.0,
-   "currentMedian": 712500000.0,
-   "riseAmount": 39000000,
-   "riseRate": 5.79,
-   "baselineTradeCount": 8,
-   "currentTradeCount": 4,
-   "confidence": "low",
-   "warnings": [
-    "서로 다른 세부 전용면적 혼합"
-   ],
-   "region": "30140 목동",
-   "exactAreas": [
-    84.9816,
-    84.9918
-   ],
-   "baselineFloorMedian": 9.0,
-   "currentFloorMedian": 13.0,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 85.0,
-   "calculationVersion": "v1.1",
-   "rank": 37
+   "rank": 40
   },
   {
    "apartmentKey": "30200-514",
@@ -1390,44 +1488,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 38
-  },
-  {
-   "apartmentKey": "26290-4786",
-   "aptSeq": "4786",
-   "apartmentName": "롯데캐슬인피니엘",
-   "sidoCode": "26",
-   "sggCode": "26290",
-   "areaGroup": 60.0,
-   "buildYear": 2026,
-   "referenceMonth": "202611",
-   "baselineMedian": 560000000.0,
-   "currentMedian": 591500000.0,
-   "riseAmount": 31500000,
-   "riseRate": 5.62,
-   "baselineTradeCount": 48,
-   "currentTradeCount": 4,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)",
-    "서로 다른 세부 전용면적 혼합",
-    "직거래 포함 이력 존재"
-   ],
-   "region": "26290 문현동",
-   "exactAreas": [
-    59.9664,
-    59.9665
-   ],
-   "baselineFloorMedian": 15.5,
-   "currentFloorMedian": 12.0,
-   "baselineDirectTradeCount": 4,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": true,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 60.0,
-   "calculationVersion": "v1.1",
-   "rank": 39
+   "rank": 41
   },
   {
    "apartmentKey": "31140-1296",
@@ -1459,7 +1520,42 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 40
+   "rank": 42
+  },
+  {
+   "apartmentKey": "30140-1252",
+   "aptSeq": "1252",
+   "apartmentName": "목동더샵리슈빌",
+   "sidoCode": "30",
+   "sggCode": "30140",
+   "areaGroup": 85.0,
+   "buildYear": 2022,
+   "referenceMonth": "202611",
+   "baselineMedian": 673500000.0,
+   "currentMedian": 710000000,
+   "riseAmount": 36500000,
+   "riseRate": 5.42,
+   "baselineTradeCount": 8,
+   "currentTradeCount": 5,
+   "confidence": "medium",
+   "warnings": [
+    "서로 다른 세부 전용면적 혼합"
+   ],
+   "region": "30140 목동",
+   "exactAreas": [
+    84.9816,
+    84.9918
+   ],
+   "baselineFloorMedian": 9.0,
+   "currentFloorMedian": 14,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 85.0,
+   "calculationVersion": "v1.1",
+   "rank": 43
   },
   {
    "apartmentKey": "26470-1552",
@@ -1494,7 +1590,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 41
+   "rank": 44
   },
   {
    "apartmentKey": "26350-2108",
@@ -1528,7 +1624,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 73.4,
    "calculationVersion": "v1.1",
-   "rank": 42
+   "rank": 45
   },
   {
    "apartmentKey": "26320-1542",
@@ -1564,7 +1660,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 116.0,
    "calculationVersion": "v1.1",
-   "rank": 43
+   "rank": 46
   },
   {
    "apartmentKey": "30200-540",
@@ -1598,7 +1694,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 114.8,
    "calculationVersion": "v1.1",
-   "rank": 44
+   "rank": 47
   },
   {
    "apartmentKey": "30200-726",
@@ -1634,7 +1730,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 45
+   "rank": 48
   },
   {
    "apartmentKey": "27110-308",
@@ -1669,7 +1765,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 46
+   "rank": 49
   },
   {
    "apartmentKey": "27260-1526",
@@ -1706,7 +1802,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 47
+   "rank": 50
   }
  ]
 }

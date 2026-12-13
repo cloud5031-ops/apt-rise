@@ -3,7 +3,7 @@
  "referenceMonth": "202610",
  "status": "stable",
  "validationStatus": "valid",
- "generatedAt": "2026-12-06T09:28:20.630091+09:00",
+ "generatedAt": "2026-12-13T17:11:43.627983+09:00",
  "calculationVersion": "v1.1",
  "schemaVersion": "v1.0",
  "includedSidoCodes": [
@@ -119,12 +119,12 @@
   "51830"
  ],
  "failedSggCodes": [],
- "rawTradeCount": 5344,
- "validTradeCount": 5176,
- "cancelledTradeCount": 168,
- "directTradeCount": 528,
- "candidateGroupCount": 2985,
- "filteredOutGroupCount": 2958,
+ "rawTradeCount": 5357,
+ "validTradeCount": 5178,
+ "cancelledTradeCount": 179,
+ "directTradeCount": 529,
+ "candidateGroupCount": 2986,
+ "filteredOutGroupCount": 2959,
  "items": [
   {
    "apartmentKey": "43130-70",
@@ -510,6 +510,40 @@
    "rank": 11
   },
   {
+   "apartmentKey": "44200-602",
+   "aptSeq": "602",
+   "apartmentName": "탕정삼성트라팰리스(5단지)",
+   "sidoCode": "44",
+   "sggCode": "44200",
+   "areaGroup": 84.7,
+   "buildYear": 2014,
+   "referenceMonth": "202610",
+   "baselineMedian": 402500000.0,
+   "currentMedian": 440000000,
+   "riseAmount": 37500000,
+   "riseRate": 9.32,
+   "baselineTradeCount": 2,
+   "currentTradeCount": 3,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "44200 탕정면 명암리",
+   "exactAreas": [
+    84.68
+   ],
+   "baselineFloorMedian": 10.0,
+   "currentFloorMedian": 31,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.7,
+   "calculationVersion": "v1.1",
+   "rank": 12
+  },
+  {
    "apartmentKey": "44200-722",
    "aptSeq": "722",
    "apartmentName": "신영한들물빛도시지웰시티센트럴푸르지오2단지",
@@ -542,7 +576,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 12
+   "rank": 13
   },
   {
    "apartmentKey": "36110-278",
@@ -577,40 +611,6 @@
    "directTradeWarning": true,
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
-   "calculationVersion": "v1.1",
-   "rank": 13
-  },
-  {
-   "apartmentKey": "44200-602",
-   "aptSeq": "602",
-   "apartmentName": "탕정삼성트라팰리스(5단지)",
-   "sidoCode": "44",
-   "sggCode": "44200",
-   "areaGroup": 84.7,
-   "buildYear": 2014,
-   "referenceMonth": "202610",
-   "baselineMedian": 405000000,
-   "currentMedian": 440000000,
-   "riseAmount": 35000000,
-   "riseRate": 8.64,
-   "baselineTradeCount": 3,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "44200 탕정면 명암리",
-   "exactAreas": [
-    84.68
-   ],
-   "baselineFloorMedian": 14,
-   "currentFloorMedian": 31,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
    "rank": 14
   },

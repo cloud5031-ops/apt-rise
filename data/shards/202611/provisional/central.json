@@ -3,7 +3,7 @@
  "referenceMonth": "202611",
  "status": "provisional",
  "validationStatus": "valid",
- "generatedAt": "2026-12-06T09:28:20.630091+09:00",
+ "generatedAt": "2026-12-13T17:11:43.627983+09:00",
  "calculationVersion": "v1.1",
  "schemaVersion": "v1.0",
  "includedSidoCodes": [
@@ -119,12 +119,12 @@
   "51830"
  ],
  "failedSggCodes": [],
- "rawTradeCount": 4168,
- "validTradeCount": 4080,
- "cancelledTradeCount": 88,
- "directTradeCount": 475,
- "candidateGroupCount": 2484,
- "filteredOutGroupCount": 2452,
+ "rawTradeCount": 4398,
+ "validTradeCount": 4286,
+ "cancelledTradeCount": 112,
+ "directTradeCount": 527,
+ "candidateGroupCount": 2590,
+ "filteredOutGroupCount": 2559,
  "items": [
   {
    "apartmentKey": "51130-92",
@@ -297,6 +297,42 @@
    "rank": 5
   },
   {
+   "apartmentKey": "44131-988",
+   "aptSeq": "988",
+   "apartmentName": "봉서산아이파크",
+   "sidoCode": "44",
+   "sggCode": "44131",
+   "areaGroup": 85.0,
+   "buildYear": 2018,
+   "referenceMonth": "202611",
+   "baselineMedian": 357000000.0,
+   "currentMedian": 400000000,
+   "riseAmount": 43000000,
+   "riseRate": 12.04,
+   "baselineTradeCount": 2,
+   "currentTradeCount": 3,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)",
+    "서로 다른 세부 전용면적 혼합"
+   ],
+   "region": "44131 봉명동",
+   "exactAreas": [
+    84.992,
+    84.9525
+   ],
+   "baselineFloorMedian": 18.0,
+   "currentFloorMedian": 8,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 85.0,
+   "calculationVersion": "v1.1",
+   "rank": 6
+  },
+  {
    "apartmentKey": "51760-293",
    "aptSeq": "293",
    "apartmentName": "더리치먼드평창",
@@ -328,7 +364,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 82.3,
    "calculationVersion": "v1.1",
-   "rank": 6
+   "rank": 7
   },
   {
    "apartmentKey": "43113-528",
@@ -360,7 +396,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 7
+   "rank": 8
   },
   {
    "apartmentKey": "36110-400",
@@ -394,7 +430,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 70.0,
    "calculationVersion": "v1.1",
-   "rank": 8
+   "rank": 9
   },
   {
    "apartmentKey": "44800-352",
@@ -429,7 +465,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 9
+   "rank": 10
   },
   {
    "apartmentKey": "44133-848",
@@ -466,7 +502,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 100.0,
    "calculationVersion": "v1.1",
-   "rank": 10
+   "rank": 11
   },
   {
    "apartmentKey": "36110-231",
@@ -498,7 +534,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.6,
    "calculationVersion": "v1.1",
-   "rank": 11
+   "rank": 12
   },
   {
    "apartmentKey": "36110-391",
@@ -532,43 +568,6 @@
    "directTradeWarning": false,
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.2,
-   "calculationVersion": "v1.1",
-   "rank": 12
-  },
-  {
-   "apartmentKey": "44131-988",
-   "aptSeq": "988",
-   "apartmentName": "봉서산아이파크",
-   "sidoCode": "44",
-   "sggCode": "44131",
-   "areaGroup": 85.0,
-   "buildYear": 2018,
-   "referenceMonth": "202611",
-   "baselineMedian": 357000000.0,
-   "currentMedian": 387500000.0,
-   "riseAmount": 30500000,
-   "riseRate": 8.54,
-   "baselineTradeCount": 2,
-   "currentTradeCount": 2,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)",
-    "서로 다른 세부 전용면적 혼합",
-    "비교/기준 기간 거래량 모두 최소 조건(2건)"
-   ],
-   "region": "44131 봉명동",
-   "exactAreas": [
-    84.992,
-    84.9525
-   ],
-   "baselineFloorMedian": 18.0,
-   "currentFloorMedian": 10.5,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
    "rank": 13
   },
@@ -605,42 +604,6 @@
    "rank": 14
   },
   {
-   "apartmentKey": "36110-323",
-   "aptSeq": "323",
-   "apartmentName": "가락마을6단지(중흥S클래스프라디움)",
-   "sidoCode": "36",
-   "sggCode": "36110",
-   "areaGroup": 59.7,
-   "buildYear": 2015,
-   "referenceMonth": "202611",
-   "baselineMedian": 377000000,
-   "currentMedian": 409000000.0,
-   "riseAmount": 32000000,
-   "riseRate": 8.49,
-   "baselineTradeCount": 21,
-   "currentTradeCount": 4,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)",
-    "서로 다른 세부 전용면적 혼합"
-   ],
-   "region": "36110 고운동",
-   "exactAreas": [
-    59.7236,
-    59.6866
-   ],
-   "baselineFloorMedian": 13,
-   "currentFloorMedian": 16.5,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 59.7,
-   "calculationVersion": "v1.1",
-   "rank": 15
-  },
-  {
    "apartmentKey": "36110-346",
    "aptSeq": "346",
    "apartmentName": "새뜸마을1단지(메이저시티)",
@@ -672,43 +635,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 16
-  },
-  {
-   "apartmentKey": "43130-726",
-   "aptSeq": "726",
-   "apartmentName": "충주센트럴푸르지오",
-   "sidoCode": "43",
-   "sggCode": "43130",
-   "areaGroup": 85.0,
-   "buildYear": 2018,
-   "referenceMonth": "202611",
-   "baselineMedian": 436500000.0,
-   "currentMedian": 473000000,
-   "riseAmount": 36500000,
-   "riseRate": 8.36,
-   "baselineTradeCount": 4,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)",
-    "서로 다른 세부 전용면적 혼합"
-   ],
-   "region": "43130 연수동",
-   "exactAreas": [
-    84.9589,
-    84.9593
-   ],
-   "baselineFloorMedian": 8.0,
-   "currentFloorMedian": 26,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 85.0,
-   "calculationVersion": "v1.1",
-   "rank": 17
+   "rank": 15
   },
   {
    "apartmentKey": "44133-889",
@@ -740,7 +667,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 18
+   "rank": 16
   },
   {
    "apartmentKey": "51130-416",
@@ -772,7 +699,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 91.4,
    "calculationVersion": "v1.1",
-   "rank": 19
+   "rank": 17
   },
   {
    "apartmentKey": "36110-348",
@@ -807,7 +734,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 20
+   "rank": 18
   },
   {
    "apartmentKey": "36110-194",
@@ -843,7 +770,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 21
+   "rank": 19
   },
   {
    "apartmentKey": "43113-426",
@@ -877,7 +804,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 99.1,
    "calculationVersion": "v1.1",
-   "rank": 22
+   "rank": 20
   },
   {
    "apartmentKey": "36110-202",
@@ -912,7 +839,39 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.1,
    "calculationVersion": "v1.1",
-   "rank": 23
+   "rank": 21
+  },
+  {
+   "apartmentKey": "36110-232",
+   "aptSeq": "232",
+   "apartmentName": "더샵센트럴시티",
+   "sidoCode": "36",
+   "sggCode": "36110",
+   "areaGroup": 84.7,
+   "buildYear": 2013,
+   "referenceMonth": "202611",
+   "baselineMedian": 660000000.0,
+   "currentMedian": 705000000.0,
+   "riseAmount": 45000000,
+   "riseRate": 6.82,
+   "baselineTradeCount": 4,
+   "currentTradeCount": 2,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "36110 어진동",
+   "exactAreas": [
+    84.73
+   ],
+   "baselineFloorMedian": 12.5,
+   "currentFloorMedian": 13.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 84.7,
+   "calculationVersion": "v1.1",
+   "rank": 22
   },
   {
    "apartmentKey": "43113-531",
@@ -946,7 +905,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.4,
    "calculationVersion": "v1.1",
-   "rank": 24
+   "rank": 23
   },
   {
    "apartmentKey": "36110-358",
@@ -975,6 +934,41 @@
    ],
    "baselineFloorMedian": 9,
    "currentFloorMedian": 8.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.9,
+   "calculationVersion": "v1.1",
+   "rank": 24
+  },
+  {
+   "apartmentKey": "43113-548",
+   "aptSeq": "548",
+   "apartmentName": "가경아이파크5단지",
+   "sidoCode": "43",
+   "sggCode": "43113",
+   "areaGroup": 84.9,
+   "buildYear": 2023,
+   "referenceMonth": "202611",
+   "baselineMedian": 652000000,
+   "currentMedian": 694000000.0,
+   "riseAmount": 42000000,
+   "riseRate": 6.44,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 6,
+   "confidence": "low",
+   "warnings": [
+    "서로 다른 세부 전용면적 혼합"
+   ],
+   "region": "43113 강서동",
+   "exactAreas": [
+    84.8743,
+    84.8833
+   ],
+   "baselineFloorMedian": 18,
+   "currentFloorMedian": 15.5,
    "baselineDirectTradeCount": 0,
    "currentDirectTradeCount": 0,
    "floorMixWarning": false,
@@ -1053,42 +1047,6 @@
    "rank": 27
   },
   {
-   "apartmentKey": "43113-548",
-   "aptSeq": "548",
-   "apartmentName": "가경아이파크5단지",
-   "sidoCode": "43",
-   "sggCode": "43113",
-   "areaGroup": 84.9,
-   "buildYear": 2023,
-   "referenceMonth": "202611",
-   "baselineMedian": 652000000,
-   "currentMedian": 690000000,
-   "riseAmount": 38000000,
-   "riseRate": 5.83,
-   "baselineTradeCount": 3,
-   "currentTradeCount": 7,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)",
-    "서로 다른 세부 전용면적 혼합"
-   ],
-   "region": "43113 강서동",
-   "exactAreas": [
-    84.8743,
-    84.8833
-   ],
-   "baselineFloorMedian": 18,
-   "currentFloorMedian": 15,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 84.9,
-   "calculationVersion": "v1.1",
-   "rank": 28
-  },
-  {
    "apartmentKey": "36110-251",
    "aptSeq": "251",
    "apartmentName": "가재마을5단지",
@@ -1120,41 +1078,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 29
-  },
-  {
-   "apartmentKey": "43113-526",
-   "aptSeq": "526",
-   "apartmentName": "청주테크노폴리스푸르지오",
-   "sidoCode": "43",
-   "sggCode": "43113",
-   "areaGroup": 85.0,
-   "buildYear": 2018,
-   "referenceMonth": "202611",
-   "baselineMedian": 560000000,
-   "currentMedian": 590000000.0,
-   "riseAmount": 30000000,
-   "riseRate": 5.36,
-   "baselineTradeCount": 5,
-   "currentTradeCount": 12,
-   "confidence": "medium",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "43113 송절동",
-   "exactAreas": [
-    84.995
-   ],
-   "baselineFloorMedian": 5,
-   "currentFloorMedian": 9.5,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 85.0,
-   "calculationVersion": "v1.1",
-   "rank": 30
+   "rank": 28
   },
   {
    "apartmentKey": "36110-385",
@@ -1188,7 +1112,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 31
+   "rank": 29
   },
   {
    "apartmentKey": "36110-413",
@@ -1223,7 +1147,39 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 112.3,
    "calculationVersion": "v1.1",
-   "rank": 32
+   "rank": 30
+  },
+  {
+   "apartmentKey": "43113-548",
+   "aptSeq": "548",
+   "apartmentName": "가경아이파크5단지",
+   "sidoCode": "43",
+   "sggCode": "43113",
+   "areaGroup": 101.6,
+   "buildYear": 2023,
+   "referenceMonth": "202611",
+   "baselineMedian": 713000000,
+   "currentMedian": 745000000,
+   "riseAmount": 32000000,
+   "riseRate": 4.49,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 3,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "43113 강서동",
+   "exactAreas": [
+    101.5539
+   ],
+   "baselineFloorMedian": 18,
+   "currentFloorMedian": 17,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 101.6,
+   "calculationVersion": "v1.1",
+   "rank": 31
   }
  ]
 }

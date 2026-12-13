@@ -3,7 +3,7 @@
  "referenceMonth": "202611",
  "status": "provisional",
  "validationStatus": "valid",
- "generatedAt": "2026-12-06T09:34:33.275106+09:00",
+ "generatedAt": "2026-12-13T17:21:43.102763+09:00",
  "calculationVersion": "v1.1",
  "schemaVersion": "v1.0",
  "includedSidoCodes": [
@@ -149,12 +149,12 @@
   "52800"
  ],
  "failedSggCodes": [],
- "rawTradeCount": 4692,
- "validTradeCount": 4590,
- "cancelledTradeCount": 102,
- "directTradeCount": 540,
- "candidateGroupCount": 3016,
- "filteredOutGroupCount": 2987,
+ "rawTradeCount": 4955,
+ "validTradeCount": 4830,
+ "cancelledTradeCount": 125,
+ "directTradeCount": 601,
+ "candidateGroupCount": 3133,
+ "filteredOutGroupCount": 3103,
  "items": [
   {
    "apartmentKey": "48330-83",
@@ -313,18 +313,19 @@
    "currentTradeCount": 2,
    "confidence": "low",
    "warnings": [
+    "직거래 포함 이력 존재",
     "20% 이상 급변동"
    ],
    "region": "52140 영등동",
    "exactAreas": [
     59.76
    ],
-   "baselineFloorMedian": 11,
+   "baselineFloorMedian": 11.0,
    "currentFloorMedian": 6.0,
-   "baselineDirectTradeCount": 0,
+   "baselineDirectTradeCount": 1,
    "currentDirectTradeCount": 0,
    "floorMixWarning": false,
-   "directTradeWarning": false,
+   "directTradeWarning": true,
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
@@ -609,6 +610,40 @@
    "rank": 13
   },
   {
+   "apartmentKey": "47170-273",
+   "aptSeq": "273",
+   "apartmentName": "안동센트럴자이",
+   "sidoCode": "47",
+   "sggCode": "47170",
+   "areaGroup": 84.9,
+   "buildYear": 2015,
+   "referenceMonth": "202611",
+   "baselineMedian": 415000000,
+   "currentMedian": 482250000.0,
+   "riseAmount": 67250000,
+   "riseRate": 16.2,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 2,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "47170 당북동",
+   "exactAreas": [
+    84.898
+   ],
+   "baselineFloorMedian": 5,
+   "currentFloorMedian": 11.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.9,
+   "calculationVersion": "v1.1",
+   "rank": 14
+  },
+  {
    "apartmentKey": "48250-2039",
    "aptSeq": "2039",
    "apartmentName": "더스카이시티제니스앤프라우",
@@ -641,7 +676,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 14
+   "rank": 15
   },
   {
    "apartmentKey": "47900-125",
@@ -678,7 +713,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 15
+   "rank": 16
   },
   {
    "apartmentKey": "48170-134",
@@ -710,7 +745,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 16
+   "rank": 17
   },
   {
    "apartmentKey": "48123-63",
@@ -744,7 +779,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 68.8,
    "calculationVersion": "v1.1",
-   "rank": 17
+   "rank": 18
   },
   {
    "apartmentKey": "48250-2039",
@@ -778,7 +813,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.7,
    "calculationVersion": "v1.1",
-   "rank": 18
+   "rank": 19
   },
   {
    "apartmentKey": "48121-649",
@@ -813,7 +848,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 19
+   "rank": 20
   },
   {
    "apartmentKey": "52130-856",
@@ -848,7 +883,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 20
+   "rank": 21
   },
   {
    "apartmentKey": "48123-154",
@@ -882,7 +917,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 101.9,
    "calculationVersion": "v1.1",
-   "rank": 21
+   "rank": 22
   },
   {
    "apartmentKey": "48123-59",
@@ -914,7 +949,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 76.1,
    "calculationVersion": "v1.1",
-   "rank": 22
+   "rank": 23
   },
   {
    "apartmentKey": "52113-762",
@@ -949,7 +984,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 76.8,
    "calculationVersion": "v1.1",
-   "rank": 23
+   "rank": 24
   },
   {
    "apartmentKey": "48270-348",
@@ -986,7 +1021,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 24
+   "rank": 25
   },
   {
    "apartmentKey": "48123-807",
@@ -1021,7 +1056,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 25
+   "rank": 26
   },
   {
    "apartmentKey": "48250-1858",
@@ -1058,7 +1093,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 26
+   "rank": 27
   },
   {
    "apartmentKey": "52113-692",
@@ -1090,7 +1125,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 27
+   "rank": 28
   },
   {
    "apartmentKey": "48123-64",
@@ -1122,7 +1157,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 69.8,
    "calculationVersion": "v1.1",
-   "rank": 28
+   "rank": 29
   },
   {
    "apartmentKey": "48123-177",
@@ -1158,7 +1193,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 29
+   "rank": 30
   }
  ]
 }
