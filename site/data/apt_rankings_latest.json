@@ -1,8 +1,8 @@
 {
  "referenceMonth": "202610",
  "status": "stable",
- "collectedAt": "2026-12-14T17:56:31.280542+09:00",
- "itemCount": 904,
+ "collectedAt": "2026-12-19T08:01:22.717104+09:00",
+ "itemCount": 902,
  "items": [
   {
    "apartmentKey": "27290-167",
@@ -1877,40 +1877,6 @@
    "rank": 54
   },
   {
-   "apartmentKey": "41117-39",
-   "aptSeq": "39",
-   "apartmentName": "벽적골한신",
-   "sidoCode": "41",
-   "sggCode": "41117",
-   "areaGroup": 59.8,
-   "buildYear": 1997,
-   "referenceMonth": "202610",
-   "baselineMedian": 500000000,
-   "currentMedian": 595000000.0,
-   "riseAmount": 95000000,
-   "riseRate": 19.0,
-   "baselineTradeCount": 45,
-   "currentTradeCount": 12,
-   "confidence": "medium",
-   "warnings": [
-    "직거래 포함 이력 존재"
-   ],
-   "region": "41117 영통동",
-   "exactAreas": [
-    59.84
-   ],
-   "baselineFloorMedian": 8.5,
-   "currentFloorMedian": 10.5,
-   "baselineDirectTradeCount": 1,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": true,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 59.8,
-   "calculationVersion": "v1.1",
-   "rank": 55
-  },
-  {
    "apartmentKey": "41117-36",
    "aptSeq": "36",
    "apartmentName": "벽적골두산",
@@ -1942,7 +1908,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 56
+   "rank": 55
   },
   {
    "apartmentKey": "43112-279",
@@ -1974,7 +1940,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 57
+   "rank": 56
   },
   {
    "apartmentKey": "11530-153",
@@ -2008,7 +1974,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.1,
    "calculationVersion": "v1.1",
-   "rank": 58
+   "rank": 57
   },
   {
    "apartmentKey": "41597-41590-1894",
@@ -2040,7 +2006,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 83.0,
    "calculationVersion": "v1.1",
-   "rank": 59
+   "rank": 58
   },
   {
    "apartmentKey": "11290-88",
@@ -2075,7 +2041,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 60
+   "rank": 59
   },
   {
    "apartmentKey": "41115-51",
@@ -2110,7 +2076,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 41.9,
    "calculationVersion": "v1.1",
-   "rank": 61
+   "rank": 60
   },
   {
    "apartmentKey": "41192-245",
@@ -2146,7 +2112,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 49.7,
    "calculationVersion": "v1.1",
-   "rank": 62
+   "rank": 61
   },
   {
    "apartmentKey": "41117-64",
@@ -2178,6 +2144,40 @@
    "currentDirectTradeCount": 0,
    "floorMixWarning": false,
    "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 59.8,
+   "calculationVersion": "v1.1",
+   "rank": 62
+  },
+  {
+   "apartmentKey": "41117-39",
+   "aptSeq": "39",
+   "apartmentName": "벽적골한신",
+   "sidoCode": "41",
+   "sggCode": "41117",
+   "areaGroup": 59.8,
+   "buildYear": 1997,
+   "referenceMonth": "202610",
+   "baselineMedian": 500000000,
+   "currentMedian": 590000000,
+   "riseAmount": 90000000,
+   "riseRate": 18.0,
+   "baselineTradeCount": 45,
+   "currentTradeCount": 11,
+   "confidence": "medium",
+   "warnings": [
+    "직거래 포함 이력 존재"
+   ],
+   "region": "41117 영통동",
+   "exactAreas": [
+    59.84
+   ],
+   "baselineFloorMedian": 8.5,
+   "currentFloorMedian": 10,
+   "baselineDirectTradeCount": 1,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": true,
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
@@ -6594,13 +6594,14 @@
    "buildYear": 1997,
    "referenceMonth": "202610",
    "baselineMedian": 357500000.0,
-   "currentMedian": 400000000,
+   "currentMedian": 400000000.0,
    "riseAmount": 42500000,
    "riseRate": 11.89,
    "baselineTradeCount": 28,
-   "currentTradeCount": 9,
+   "currentTradeCount": 8,
    "confidence": "medium",
    "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)",
     "서로 다른 세부 전용면적 혼합"
    ],
    "region": "41410 산본동",
@@ -6609,10 +6610,10 @@
     59.99
    ],
    "baselineFloorMedian": 9.5,
-   "currentFloorMedian": 15,
+   "currentFloorMedian": 15.5,
    "baselineDirectTradeCount": 0,
    "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
+   "floorMixWarning": true,
    "directTradeWarning": false,
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
@@ -7266,40 +7267,6 @@
    "rank": 214
   },
   {
-   "apartmentKey": "11440-5606",
-   "aptSeq": "5606",
-   "apartmentName": "마포한강2차푸르지오",
-   "sidoCode": "11",
-   "sggCode": "11440",
-   "areaGroup": 83.5,
-   "buildYear": 2016,
-   "referenceMonth": "202610",
-   "baselineMedian": 1915000000.0,
-   "currentMedian": 2130000000.0,
-   "riseAmount": 215000000,
-   "riseRate": 11.23,
-   "baselineTradeCount": 4,
-   "currentTradeCount": 2,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "11440 합정동",
-   "exactAreas": [
-    83.45
-   ],
-   "baselineFloorMedian": 11.5,
-   "currentFloorMedian": 27.0,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 83.5,
-   "calculationVersion": "v1.1",
-   "rank": 215
-  },
-  {
    "apartmentKey": "41173-82",
    "aptSeq": "82",
    "apartmentName": "래미안인덕원더포인트",
@@ -7331,7 +7298,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 216
+   "rank": 215
   },
   {
    "apartmentKey": "27290-1193",
@@ -7365,7 +7332,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 217
+   "rank": 216
   },
   {
    "apartmentKey": "41465-120",
@@ -7397,7 +7364,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 218
+   "rank": 217
   },
   {
    "apartmentKey": "41117-234",
@@ -7429,7 +7396,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 219
+   "rank": 218
   },
   {
    "apartmentKey": "41480-543",
@@ -7461,7 +7428,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 110.1,
    "calculationVersion": "v1.1",
-   "rank": 220
+   "rank": 219
   },
   {
    "apartmentKey": "41115-43",
@@ -7493,7 +7460,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 221
+   "rank": 220
   },
   {
    "apartmentKey": "44131-980",
@@ -7527,7 +7494,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 222
+   "rank": 221
   },
   {
    "apartmentKey": "48170-541",
@@ -7562,7 +7529,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 223
+   "rank": 222
   },
   {
    "apartmentKey": "41192-309",
@@ -7594,7 +7561,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 224
+   "rank": 223
   },
   {
    "apartmentKey": "41113-68",
@@ -7628,7 +7595,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 225
+   "rank": 224
   },
   {
    "apartmentKey": "27710-304",
@@ -7664,7 +7631,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 226
+   "rank": 225
   },
   {
    "apartmentKey": "41310-72",
@@ -7698,7 +7665,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 227
+   "rank": 226
   },
   {
    "apartmentKey": "30230-27",
@@ -7730,7 +7697,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 228
+   "rank": 227
   },
   {
    "apartmentKey": "41610-6202",
@@ -7766,7 +7733,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 72.9,
    "calculationVersion": "v1.1",
-   "rank": 229
+   "rank": 228
   },
   {
    "apartmentKey": "41570-771",
@@ -7802,7 +7769,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 101.7,
    "calculationVersion": "v1.1",
-   "rank": 230
+   "rank": 229
   },
   {
    "apartmentKey": "41173-22",
@@ -7836,7 +7803,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 35.1,
    "calculationVersion": "v1.1",
-   "rank": 231
+   "rank": 230
   },
   {
    "apartmentKey": "11380-247",
@@ -7870,7 +7837,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 232
+   "rank": 231
   },
   {
    "apartmentKey": "41370-523",
@@ -7902,7 +7869,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 233
+   "rank": 232
   },
   {
    "apartmentKey": "41465-436",
@@ -7934,7 +7901,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 234
+   "rank": 233
   },
   {
    "apartmentKey": "41173-2",
@@ -7968,7 +7935,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 235
+   "rank": 234
   },
   {
    "apartmentKey": "41113-1552",
@@ -8000,7 +7967,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 236
+   "rank": 235
   },
   {
    "apartmentKey": "41117-385",
@@ -8034,7 +8001,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 237
+   "rank": 236
   },
   {
    "apartmentKey": "41192-285",
@@ -8069,7 +8036,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 121.8,
    "calculationVersion": "v1.1",
-   "rank": 238
+   "rank": 237
   },
   {
    "apartmentKey": "41595-41590-35",
@@ -8101,7 +8068,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 239
+   "rank": 238
   },
   {
    "apartmentKey": "11290-38",
@@ -8133,7 +8100,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 240
+   "rank": 239
   },
   {
    "apartmentKey": "28200-4302",
@@ -8167,7 +8134,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 241
+   "rank": 240
   },
   {
    "apartmentKey": "41480-530",
@@ -8202,7 +8169,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 242
+   "rank": 241
   },
   {
    "apartmentKey": "41117-290",
@@ -8237,7 +8204,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 243
+   "rank": 242
   },
   {
    "apartmentKey": "41410-47",
@@ -8269,7 +8236,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 99.3,
    "calculationVersion": "v1.1",
-   "rank": 244
+   "rank": 243
   },
   {
    "apartmentKey": "11350-112",
@@ -8303,7 +8270,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 44.5,
    "calculationVersion": "v1.1",
-   "rank": 245
+   "rank": 244
   },
   {
    "apartmentKey": "41830-736",
@@ -8338,7 +8305,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 246
+   "rank": 245
   },
   {
    "apartmentKey": "48240-395",
@@ -8375,7 +8342,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 247
+   "rank": 246
   },
   {
    "apartmentKey": "11530-89",
@@ -8409,7 +8376,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.6,
    "calculationVersion": "v1.1",
-   "rank": 248
+   "rank": 247
   },
   {
    "apartmentKey": "48170-487",
@@ -8446,7 +8413,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 249
+   "rank": 248
   },
   {
    "apartmentKey": "41115-1905",
@@ -8478,7 +8445,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 250
+   "rank": 249
   },
   {
    "apartmentKey": "41430-40",
@@ -8510,7 +8477,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 79.0,
    "calculationVersion": "v1.1",
-   "rank": 251
+   "rank": 250
   },
   {
    "apartmentKey": "11230-2078",
@@ -8546,7 +8513,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 252
+   "rank": 251
   },
   {
    "apartmentKey": "51110-403",
@@ -8580,7 +8547,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 253
+   "rank": 252
   },
   {
    "apartmentKey": "41360-117",
@@ -8614,7 +8581,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 254
+   "rank": 253
   },
   {
    "apartmentKey": "41410-1320",
@@ -8649,7 +8616,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 255
+   "rank": 254
   },
   {
    "apartmentKey": "41595-41590-1335",
@@ -8689,7 +8656,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 256
+   "rank": 255
   },
   {
    "apartmentKey": "41430-47",
@@ -8721,7 +8688,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 257
+   "rank": 256
   },
   {
    "apartmentKey": "41117-30",
@@ -8753,7 +8720,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 50.0,
    "calculationVersion": "v1.1",
-   "rank": 258
+   "rank": 257
   },
   {
    "apartmentKey": "41173-180",
@@ -8787,7 +8754,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 114.6,
    "calculationVersion": "v1.1",
-   "rank": 259
+   "rank": 258
   },
   {
    "apartmentKey": "11530-58",
@@ -8821,7 +8788,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 260
+   "rank": 259
   },
   {
    "apartmentKey": "41115-1882",
@@ -8855,7 +8822,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 81.9,
    "calculationVersion": "v1.1",
-   "rank": 261
+   "rank": 260
   },
   {
    "apartmentKey": "11530-3249",
@@ -8890,7 +8857,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 50.1,
    "calculationVersion": "v1.1",
-   "rank": 262
+   "rank": 261
   },
   {
    "apartmentKey": "41117-60",
@@ -8924,7 +8891,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 263
+   "rank": 262
   },
   {
    "apartmentKey": "30110-987",
@@ -8958,7 +8925,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 264
+   "rank": 263
   },
   {
    "apartmentKey": "41597-41590-36",
@@ -8992,7 +8959,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 72.6,
    "calculationVersion": "v1.1",
-   "rank": 265
+   "rank": 264
   },
   {
    "apartmentKey": "41450-10",
@@ -9024,7 +8991,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 266
+   "rank": 265
   },
   {
    "apartmentKey": "11500-146",
@@ -9056,7 +9023,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 34.4,
    "calculationVersion": "v1.1",
-   "rank": 267
+   "rank": 266
   },
   {
    "apartmentKey": "41597-41590-2048",
@@ -9093,7 +9060,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 54.6,
    "calculationVersion": "v1.1",
-   "rank": 268
+   "rank": 267
   },
   {
    "apartmentKey": "41117-77",
@@ -9127,7 +9094,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.9,
    "calculationVersion": "v1.1",
-   "rank": 269
+   "rank": 268
   },
   {
    "apartmentKey": "11140-28",
@@ -9161,7 +9128,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 114.9,
    "calculationVersion": "v1.1",
-   "rank": 270
+   "rank": 269
   },
   {
    "apartmentKey": "41465-475",
@@ -9196,7 +9163,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 271
+   "rank": 270
   },
   {
    "apartmentKey": "41597-41590-1068",
@@ -9232,7 +9199,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 272
+   "rank": 271
   },
   {
    "apartmentKey": "41115-9",
@@ -9266,7 +9233,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 273
+   "rank": 272
   },
   {
    "apartmentKey": "41192-286",
@@ -9302,7 +9269,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 274
+   "rank": 273
   },
   {
    "apartmentKey": "41192-333",
@@ -9334,7 +9301,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 275
+   "rank": 274
   },
   {
    "apartmentKey": "11380-186",
@@ -9368,7 +9335,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 276
+   "rank": 275
   },
   {
    "apartmentKey": "11260-100",
@@ -9403,7 +9370,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 277
+   "rank": 276
   },
   {
    "apartmentKey": "41281-98",
@@ -9435,7 +9402,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 69.0,
    "calculationVersion": "v1.1",
-   "rank": 278
+   "rank": 277
   },
   {
    "apartmentKey": "41220-3777",
@@ -9471,7 +9438,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 279
+   "rank": 278
   },
   {
    "apartmentKey": "11500-193",
@@ -9503,7 +9470,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 33.6,
    "calculationVersion": "v1.1",
-   "rank": 280
+   "rank": 279
   },
   {
    "apartmentKey": "41113-2569",
@@ -9538,7 +9505,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 281
+   "rank": 280
   },
   {
    "apartmentKey": "51130-344",
@@ -9574,7 +9541,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 282
+   "rank": 281
   },
   {
    "apartmentKey": "41610-6162",
@@ -9610,7 +9577,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 72.9,
    "calculationVersion": "v1.1",
-   "rank": 283
+   "rank": 282
   },
   {
    "apartmentKey": "11530-2",
@@ -9646,7 +9613,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 64.0,
    "calculationVersion": "v1.1",
-   "rank": 284
+   "rank": 283
   },
   {
    "apartmentKey": "41595-41590-1605",
@@ -9683,7 +9650,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 285
+   "rank": 284
   },
   {
    "apartmentKey": "41220-3512",
@@ -9715,7 +9682,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 64.9,
    "calculationVersion": "v1.1",
-   "rank": 286
+   "rank": 285
   },
   {
    "apartmentKey": "41113-1866",
@@ -9749,7 +9716,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 287
+   "rank": 286
   },
   {
    "apartmentKey": "52130-543",
@@ -9786,7 +9753,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 288
+   "rank": 287
   },
   {
    "apartmentKey": "30170-38",
@@ -9818,7 +9785,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 289
+   "rank": 288
   },
   {
    "apartmentKey": "41450-382",
@@ -9852,7 +9819,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 290
+   "rank": 289
   },
   {
    "apartmentKey": "41410-51",
@@ -9863,11 +9830,11 @@
    "areaGroup": 58.7,
    "buildYear": 1994,
    "referenceMonth": "202610",
-   "baselineMedian": 610000000,
+   "baselineMedian": 610000000.0,
    "currentMedian": 670000000,
    "riseAmount": 60000000,
    "riseRate": 9.84,
-   "baselineTradeCount": 15,
+   "baselineTradeCount": 14,
    "currentTradeCount": 9,
    "confidence": "medium",
    "warnings": [
@@ -9878,7 +9845,7 @@
    "exactAreas": [
     58.71
    ],
-   "baselineFloorMedian": 7.0,
+   "baselineFloorMedian": 6,
    "currentFloorMedian": 15,
    "baselineDirectTradeCount": 1,
    "currentDirectTradeCount": 0,
@@ -9887,7 +9854,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.7,
    "calculationVersion": "v1.1",
-   "rank": 291
+   "rank": 290
   },
   {
    "apartmentKey": "41463-79",
@@ -9921,7 +9888,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 292
+   "rank": 291
   },
   {
    "apartmentKey": "48125-554",
@@ -9958,7 +9925,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 293
+   "rank": 292
   },
   {
    "apartmentKey": "41595-41590-2172",
@@ -9993,7 +9960,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 294
+   "rank": 293
   },
   {
    "apartmentKey": "41370-814",
@@ -10025,7 +9992,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 75.3,
    "calculationVersion": "v1.1",
-   "rank": 295
+   "rank": 294
   },
   {
    "apartmentKey": "41171-78",
@@ -10059,7 +10026,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 79.6,
    "calculationVersion": "v1.1",
-   "rank": 296
+   "rank": 295
   },
   {
    "apartmentKey": "41171-78",
@@ -10093,7 +10060,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 55.5,
    "calculationVersion": "v1.1",
-   "rank": 297
+   "rank": 296
   },
   {
    "apartmentKey": "41210-35",
@@ -10128,7 +10095,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 298
+   "rank": 297
   },
   {
    "apartmentKey": "41360-17",
@@ -10163,7 +10130,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 299
+   "rank": 298
   },
   {
    "apartmentKey": "41113-1412",
@@ -10197,7 +10164,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 300
+   "rank": 299
   },
   {
    "apartmentKey": "41595-41590-1605",
@@ -10232,7 +10199,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 301
+   "rank": 300
   },
   {
    "apartmentKey": "48123-64",
@@ -10264,7 +10231,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 69.8,
    "calculationVersion": "v1.1",
-   "rank": 302
+   "rank": 301
   },
   {
    "apartmentKey": "11350-29",
@@ -10298,7 +10265,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.0,
    "calculationVersion": "v1.1",
-   "rank": 303
+   "rank": 302
   },
   {
    "apartmentKey": "11350-14",
@@ -10330,7 +10297,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 304
+   "rank": 303
   },
   {
    "apartmentKey": "41115-1932",
@@ -10365,7 +10332,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 305
+   "rank": 304
   },
   {
    "apartmentKey": "41465-271",
@@ -10399,7 +10366,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 306
+   "rank": 305
   },
   {
    "apartmentKey": "41281-63",
@@ -10431,7 +10398,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 307
+   "rank": 306
   },
   {
    "apartmentKey": "41117-362",
@@ -10463,7 +10430,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 308
+   "rank": 307
   },
   {
    "apartmentKey": "31710-718",
@@ -10498,7 +10465,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.9,
    "calculationVersion": "v1.1",
-   "rank": 309
+   "rank": 308
   },
   {
    "apartmentKey": "41410-52",
@@ -10532,7 +10499,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 101.9,
    "calculationVersion": "v1.1",
-   "rank": 310
+   "rank": 309
   },
   {
    "apartmentKey": "41192-228",
@@ -10566,7 +10533,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 71.6,
    "calculationVersion": "v1.1",
-   "rank": 311
+   "rank": 310
   },
   {
    "apartmentKey": "41115-20",
@@ -10598,7 +10565,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 312
+   "rank": 311
   },
   {
    "apartmentKey": "41281-3207",
@@ -10634,7 +10601,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 313
+   "rank": 312
   },
   {
    "apartmentKey": "41171-3120",
@@ -10668,7 +10635,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 114.7,
    "calculationVersion": "v1.1",
-   "rank": 314
+   "rank": 313
   },
   {
    "apartmentKey": "41115-1932",
@@ -10702,7 +10669,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 73.9,
    "calculationVersion": "v1.1",
-   "rank": 315
+   "rank": 314
   },
   {
    "apartmentKey": "41117-384",
@@ -10737,7 +10704,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 316
+   "rank": 315
   },
   {
    "apartmentKey": "41117-318",
@@ -10771,7 +10738,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 317
+   "rank": 316
   },
   {
    "apartmentKey": "31140-174",
@@ -10805,7 +10772,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 318
+   "rank": 317
   },
   {
    "apartmentKey": "41273-85",
@@ -10837,7 +10804,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 77.8,
    "calculationVersion": "v1.1",
-   "rank": 319
+   "rank": 318
   },
   {
    "apartmentKey": "41595-41590-59",
@@ -10871,7 +10838,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 320
+   "rank": 319
   },
   {
    "apartmentKey": "26530-837",
@@ -10907,7 +10874,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 321
+   "rank": 320
   },
   {
    "apartmentKey": "11350-81",
@@ -10942,7 +10909,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 27.0,
    "calculationVersion": "v1.1",
-   "rank": 322
+   "rank": 321
   },
   {
    "apartmentKey": "41171-110",
@@ -10976,7 +10943,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 323
+   "rank": 322
   },
   {
    "apartmentKey": "26260-2119",
@@ -11008,7 +10975,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 324
+   "rank": 323
   },
   {
    "apartmentKey": "44200-602",
@@ -11042,7 +11009,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 325
+   "rank": 324
   },
   {
    "apartmentKey": "41115-1932",
@@ -11074,7 +11041,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 326
+   "rank": 325
   },
   {
    "apartmentKey": "41370-40",
@@ -11106,7 +11073,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.3,
    "calculationVersion": "v1.1",
-   "rank": 327
+   "rank": 326
   },
   {
    "apartmentKey": "41192-257",
@@ -11139,6 +11106,40 @@
    "directTradeWarning": false,
    "compositionWarning": true,
    "exclusiveAreaGroup": 49.8,
+   "calculationVersion": "v1.1",
+   "rank": 327
+  },
+  {
+   "apartmentKey": "11440-5606",
+   "aptSeq": "5606",
+   "apartmentName": "마포한강2차푸르지오",
+   "sidoCode": "11",
+   "sggCode": "11440",
+   "areaGroup": 83.5,
+   "buildYear": 2016,
+   "referenceMonth": "202610",
+   "baselineMedian": 1950000000,
+   "currentMedian": 2130000000.0,
+   "riseAmount": 180000000,
+   "riseRate": 9.23,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 2,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "11440 합정동",
+   "exactAreas": [
+    83.45
+   ],
+   "baselineFloorMedian": 19,
+   "currentFloorMedian": 27.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 83.5,
    "calculationVersion": "v1.1",
    "rank": 328
   },
@@ -11994,6 +11995,38 @@
    "rank": 353
   },
   {
+   "apartmentKey": "41410-89",
+   "aptSeq": "89",
+   "apartmentName": "충무주공(872)",
+   "sidoCode": "41",
+   "sggCode": "41410",
+   "areaGroup": 42.8,
+   "buildYear": 1992,
+   "referenceMonth": "202610",
+   "baselineMedian": 365000000.0,
+   "currentMedian": 397500000.0,
+   "riseAmount": 32500000,
+   "riseRate": 8.9,
+   "baselineTradeCount": 16,
+   "currentTradeCount": 8,
+   "confidence": "high",
+   "warnings": [],
+   "region": "41410 금정동",
+   "exactAreas": [
+    42.75
+   ],
+   "baselineFloorMedian": 13.0,
+   "currentFloorMedian": 11.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 42.8,
+   "calculationVersion": "v1.1",
+   "rank": 354
+  },
+  {
    "apartmentKey": "41173-38",
    "aptSeq": "38",
    "apartmentName": "공작럭키",
@@ -12023,7 +12056,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.8,
    "calculationVersion": "v1.1",
-   "rank": 354
+   "rank": 355
   },
   {
    "apartmentKey": "41111-63",
@@ -12058,7 +12091,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 355
+   "rank": 356
   },
   {
    "apartmentKey": "26320-46",
@@ -12092,12 +12125,12 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 111.7,
    "calculationVersion": "v1.1",
-   "rank": 356
+   "rank": 357
   },
   {
    "apartmentKey": "41135-595",
    "aptSeq": "595",
-   "apartmentName": "힐스테이트판교엘포레A6BL",
+   "apartmentName": "힐스테이트판교엘포레6단지",
    "sidoCode": "41",
    "sggCode": "41135",
    "areaGroup": 128.2,
@@ -12124,7 +12157,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 128.2,
    "calculationVersion": "v1.1",
-   "rank": 357
+   "rank": 358
   },
   {
    "apartmentKey": "41171-2487",
@@ -12158,7 +12191,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 358
+   "rank": 359
   },
   {
    "apartmentKey": "41117-11",
@@ -12189,40 +12222,6 @@
    "directTradeWarning": false,
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
-   "calculationVersion": "v1.1",
-   "rank": 359
-  },
-  {
-   "apartmentKey": "41430-51",
-   "aptSeq": "51",
-   "apartmentName": "의왕상록",
-   "sidoCode": "41",
-   "sggCode": "41430",
-   "areaGroup": 84.9,
-   "buildYear": 2002,
-   "referenceMonth": "202610",
-   "baselineMedian": 680000000,
-   "currentMedian": 740000000,
-   "riseAmount": 60000000,
-   "riseRate": 8.82,
-   "baselineTradeCount": 5,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "41430 내손동",
-   "exactAreas": [
-    84.923
-   ],
-   "baselineFloorMedian": 9,
-   "currentFloorMedian": 2,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
    "rank": 360
   },
@@ -13027,6 +13026,40 @@
    "rank": 384
   },
   {
+   "apartmentKey": "11350-109",
+   "aptSeq": "109",
+   "apartmentName": "염광",
+   "sidoCode": "11",
+   "sggCode": "11350",
+   "areaGroup": 84.5,
+   "buildYear": 1996,
+   "referenceMonth": "202610",
+   "baselineMedian": 820000000,
+   "currentMedian": 890000000.0,
+   "riseAmount": 70000000,
+   "riseRate": 8.54,
+   "baselineTradeCount": 5,
+   "currentTradeCount": 2,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "11350 중계동",
+   "exactAreas": [
+    84.5
+   ],
+   "baselineFloorMedian": 1,
+   "currentFloorMedian": 14.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.5,
+   "calculationVersion": "v1.1",
+   "rank": 385
+  },
+  {
    "apartmentKey": "41595-41590-62",
    "aptSeq": "41590-62",
    "apartmentName": "병점역에듀포레",
@@ -13058,7 +13091,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 76.0,
    "calculationVersion": "v1.1",
-   "rank": 385
+   "rank": 386
   },
   {
    "apartmentKey": "11305-13",
@@ -13090,7 +13123,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 386
+   "rank": 387
   },
   {
    "apartmentKey": "28237-122",
@@ -13122,7 +13155,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.6,
    "calculationVersion": "v1.1",
-   "rank": 387
+   "rank": 388
   },
   {
    "apartmentKey": "41192-234",
@@ -13154,7 +13187,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 388
+   "rank": 389
   },
   {
    "apartmentKey": "41410-53",
@@ -13186,7 +13219,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 66.2,
    "calculationVersion": "v1.1",
-   "rank": 389
+   "rank": 390
   },
   {
    "apartmentKey": "41111-2267",
@@ -13220,7 +13253,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 390
+   "rank": 391
   },
   {
    "apartmentKey": "41310-12",
@@ -13254,7 +13287,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 391
+   "rank": 392
   },
   {
    "apartmentKey": "41171-3120",
@@ -13288,7 +13321,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 392
+   "rank": 393
   },
   {
    "apartmentKey": "41360-3696",
@@ -13322,7 +13355,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 75.0,
    "calculationVersion": "v1.1",
-   "rank": 393
+   "rank": 394
   },
   {
    "apartmentKey": "41410-28",
@@ -13354,7 +13387,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 51.6,
    "calculationVersion": "v1.1",
-   "rank": 394
+   "rank": 395
   },
   {
    "apartmentKey": "41117-65",
@@ -13386,7 +13419,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 395
+   "rank": 396
   },
   {
    "apartmentKey": "41113-1631",
@@ -13423,7 +13456,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 396
+   "rank": 397
   },
   {
    "apartmentKey": "41410-103",
@@ -13457,7 +13490,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 397
+   "rank": 398
   },
   {
    "apartmentKey": "41410-16",
@@ -13491,7 +13524,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 398
+   "rank": 399
   },
   {
    "apartmentKey": "11350-116",
@@ -13525,7 +13558,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 44.1,
    "calculationVersion": "v1.1",
-   "rank": 399
+   "rank": 400
   },
   {
    "apartmentKey": "41360-3385",
@@ -13560,7 +13593,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 400
+   "rank": 401
   },
   {
    "apartmentKey": "41450-221",
@@ -13596,7 +13629,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 401
+   "rank": 402
   },
   {
    "apartmentKey": "11350-80",
@@ -13628,7 +13661,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 402
+   "rank": 403
   },
   {
    "apartmentKey": "11530-4392",
@@ -13662,7 +13695,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 403
+   "rank": 404
   },
   {
    "apartmentKey": "41595-41590-1786",
@@ -13699,7 +13732,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 404
+   "rank": 405
   },
   {
    "apartmentKey": "41370-859",
@@ -13731,7 +13764,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 74.7,
    "calculationVersion": "v1.1",
-   "rank": 405
+   "rank": 406
   },
   {
    "apartmentKey": "28275-28260-4679",
@@ -13766,7 +13799,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 406
+   "rank": 407
   },
   {
    "apartmentKey": "41117-234",
@@ -13801,7 +13834,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 407
+   "rank": 408
   },
   {
    "apartmentKey": "11440-135",
@@ -13837,7 +13870,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 408
+   "rank": 409
   },
   {
    "apartmentKey": "11290-3807",
@@ -13871,7 +13904,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 409
+   "rank": 410
   },
   {
    "apartmentKey": "11305-6",
@@ -13902,40 +13935,6 @@
    "directTradeWarning": false,
    "compositionWarning": false,
    "exclusiveAreaGroup": 114.8,
-   "calculationVersion": "v1.1",
-   "rank": 410
-  },
-  {
-   "apartmentKey": "11350-109",
-   "aptSeq": "109",
-   "apartmentName": "염광",
-   "sidoCode": "11",
-   "sggCode": "11350",
-   "areaGroup": 84.5,
-   "buildYear": 1996,
-   "referenceMonth": "202610",
-   "baselineMedian": 820000000,
-   "currentMedian": 888000000,
-   "riseAmount": 68000000,
-   "riseRate": 8.29,
-   "baselineTradeCount": 5,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "11350 중계동",
-   "exactAreas": [
-    84.5
-   ],
-   "baselineFloorMedian": 1,
-   "currentFloorMedian": 13,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
    "rank": 411
   },
@@ -14072,38 +14071,6 @@
    "rank": 415
   },
   {
-   "apartmentKey": "41410-89",
-   "aptSeq": "89",
-   "apartmentName": "충무주공(872)",
-   "sidoCode": "41",
-   "sggCode": "41410",
-   "areaGroup": 42.8,
-   "buildYear": 1992,
-   "referenceMonth": "202610",
-   "baselineMedian": 365000000.0,
-   "currentMedian": 395000000,
-   "riseAmount": 30000000,
-   "riseRate": 8.22,
-   "baselineTradeCount": 16,
-   "currentTradeCount": 7,
-   "confidence": "high",
-   "warnings": [],
-   "region": "41410 금정동",
-   "exactAreas": [
-    42.75
-   ],
-   "baselineFloorMedian": 13.0,
-   "currentFloorMedian": 10,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 42.8,
-   "calculationVersion": "v1.1",
-   "rank": 416
-  },
-  {
    "apartmentKey": "41173-81",
    "aptSeq": "81",
    "apartmentName": "초원LG",
@@ -14133,7 +14100,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 417
+   "rank": 416
   },
   {
    "apartmentKey": "11350-2275",
@@ -14167,7 +14134,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 418
+   "rank": 417
   },
   {
    "apartmentKey": "41117-294",
@@ -14202,7 +14169,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 419
+   "rank": 418
   },
   {
    "apartmentKey": "27170-2454",
@@ -14240,7 +14207,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 420
+   "rank": 419
   },
   {
    "apartmentKey": "41465-8",
@@ -14272,7 +14239,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 421
+   "rank": 420
   },
   {
    "apartmentKey": "41117-65",
@@ -14304,7 +14271,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.8,
    "calculationVersion": "v1.1",
-   "rank": 422
+   "rank": 421
   },
   {
    "apartmentKey": "41595-41590-63",
@@ -14336,7 +14303,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 97.1,
    "calculationVersion": "v1.1",
-   "rank": 423
+   "rank": 422
   },
   {
    "apartmentKey": "11320-40",
@@ -14368,7 +14335,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 424
+   "rank": 423
   },
   {
    "apartmentKey": "41480-1773",
@@ -14403,7 +14370,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 425
+   "rank": 424
   },
   {
    "apartmentKey": "41597-41590-1025",
@@ -14437,7 +14404,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 426
+   "rank": 425
   },
   {
    "apartmentKey": "41360-20",
@@ -14472,7 +14439,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 427
+   "rank": 426
   },
   {
    "apartmentKey": "41113-8",
@@ -14504,7 +14471,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 428
+   "rank": 427
   },
   {
    "apartmentKey": "41117-385",
@@ -14536,7 +14503,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 429
+   "rank": 428
   },
   {
    "apartmentKey": "41117-52",
@@ -14571,7 +14538,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 430
+   "rank": 429
   },
   {
    "apartmentKey": "41173-115",
@@ -14605,7 +14572,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 34.4,
    "calculationVersion": "v1.1",
-   "rank": 431
+   "rank": 430
   },
   {
    "apartmentKey": "41360-3219",
@@ -14640,7 +14607,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.3,
    "calculationVersion": "v1.1",
-   "rank": 432
+   "rank": 431
   },
   {
    "apartmentKey": "41461-2422",
@@ -14672,7 +14639,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 83.8,
    "calculationVersion": "v1.1",
-   "rank": 433
+   "rank": 432
   },
   {
    "apartmentKey": "41117-69",
@@ -14706,7 +14673,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 434
+   "rank": 433
   },
   {
    "apartmentKey": "41117-19",
@@ -14741,7 +14708,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 435
+   "rank": 434
   },
   {
    "apartmentKey": "11350-32",
@@ -14775,7 +14742,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 41.3,
    "calculationVersion": "v1.1",
-   "rank": 436
+   "rank": 435
   },
   {
    "apartmentKey": "41463-55",
@@ -14807,7 +14774,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.9,
    "calculationVersion": "v1.1",
-   "rank": 437
+   "rank": 436
   },
   {
    "apartmentKey": "41192-312",
@@ -14841,7 +14808,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 121.2,
    "calculationVersion": "v1.1",
-   "rank": 438
+   "rank": 437
   },
   {
    "apartmentKey": "41610-6089",
@@ -14877,7 +14844,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 439
+   "rank": 438
   },
   {
    "apartmentKey": "41360-18",
@@ -14912,7 +14879,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 440
+   "rank": 439
   },
   {
    "apartmentKey": "41360-3231",
@@ -14947,7 +14914,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 441
+   "rank": 440
   },
   {
    "apartmentKey": "26350-2090",
@@ -14981,7 +14948,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 442
+   "rank": 441
   },
   {
    "apartmentKey": "41220-3512",
@@ -15018,7 +14985,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 443
+   "rank": 442
   },
   {
    "apartmentKey": "11350-34",
@@ -15050,7 +15017,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 41.3,
    "calculationVersion": "v1.1",
-   "rank": 444
+   "rank": 443
   },
   {
    "apartmentKey": "11305-4123",
@@ -15082,7 +15049,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 445
+   "rank": 444
   },
   {
    "apartmentKey": "41463-27",
@@ -15114,7 +15081,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 446
+   "rank": 445
   },
   {
    "apartmentKey": "11350-14",
@@ -15146,7 +15113,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 447
+   "rank": 446
   },
   {
    "apartmentKey": "41117-27",
@@ -15183,7 +15150,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 448
+   "rank": 447
   },
   {
    "apartmentKey": "41465-137",
@@ -15217,7 +15184,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 164.4,
    "calculationVersion": "v1.1",
-   "rank": 449
+   "rank": 448
   },
   {
    "apartmentKey": "41150-2500",
@@ -15252,7 +15219,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 450
+   "rank": 449
   },
   {
    "apartmentKey": "28185-750",
@@ -15289,7 +15256,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 451
+   "rank": 450
   },
   {
    "apartmentKey": "41192-421",
@@ -15323,7 +15290,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 452
+   "rank": 451
   },
   {
    "apartmentKey": "11620-4349",
@@ -15355,7 +15322,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 453
+   "rank": 452
   },
   {
    "apartmentKey": "11350-62",
@@ -15390,7 +15357,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 49.8,
    "calculationVersion": "v1.1",
-   "rank": 454
+   "rank": 453
   },
   {
    "apartmentKey": "41370-1006",
@@ -15425,7 +15392,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 455
+   "rank": 454
   },
   {
    "apartmentKey": "41117-336",
@@ -15457,7 +15424,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 456
+   "rank": 455
   },
   {
    "apartmentKey": "41117-47",
@@ -15489,7 +15456,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 457
+   "rank": 456
   },
   {
    "apartmentKey": "41135-158",
@@ -15523,7 +15490,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 36.5,
    "calculationVersion": "v1.1",
-   "rank": 458
+   "rank": 457
   },
   {
    "apartmentKey": "41465-102",
@@ -15557,7 +15524,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 459
+   "rank": 458
   },
   {
    "apartmentKey": "41595-41590-2063",
@@ -15589,7 +15556,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 76.0,
    "calculationVersion": "v1.1",
-   "rank": 460
+   "rank": 459
   },
   {
    "apartmentKey": "41410-62",
@@ -15624,7 +15591,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 96.4,
    "calculationVersion": "v1.1",
-   "rank": 461
+   "rank": 460
   },
   {
    "apartmentKey": "41192-288",
@@ -15656,7 +15623,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.3,
    "calculationVersion": "v1.1",
-   "rank": 462
+   "rank": 461
   },
   {
    "apartmentKey": "52130-548",
@@ -15692,7 +15659,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 463
+   "rank": 462
   },
   {
    "apartmentKey": "41461-2437",
@@ -15727,7 +15694,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 464
+   "rank": 463
   },
   {
    "apartmentKey": "11620-45",
@@ -15761,7 +15728,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 465
+   "rank": 464
   },
   {
    "apartmentKey": "41133-2747",
@@ -15796,7 +15763,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 466
+   "rank": 465
   },
   {
    "apartmentKey": "41410-83",
@@ -15830,7 +15797,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.5,
    "calculationVersion": "v1.1",
-   "rank": 467
+   "rank": 466
   },
   {
    "apartmentKey": "48170-506",
@@ -15864,7 +15831,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 468
+   "rank": 467
   },
   {
    "apartmentKey": "27290-1339",
@@ -15900,7 +15867,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 469
+   "rank": 468
   },
   {
    "apartmentKey": "41410-124",
@@ -15932,7 +15899,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 470
+   "rank": 469
   },
   {
    "apartmentKey": "11350-92",
@@ -15966,7 +15933,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 114.4,
    "calculationVersion": "v1.1",
-   "rank": 471
+   "rank": 470
   },
   {
    "apartmentKey": "41133-2868",
@@ -16001,7 +15968,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 51.9,
    "calculationVersion": "v1.1",
-   "rank": 472
+   "rank": 471
   },
   {
    "apartmentKey": "41597-41590-2146",
@@ -16036,7 +16003,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 56.0,
    "calculationVersion": "v1.1",
-   "rank": 473
+   "rank": 472
   },
   {
    "apartmentKey": "41463-954",
@@ -16070,7 +16037,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 474
+   "rank": 473
   },
   {
    "apartmentKey": "41113-2056",
@@ -16106,7 +16073,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 475
+   "rank": 474
   },
   {
    "apartmentKey": "41430-810",
@@ -16140,7 +16107,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 476
+   "rank": 475
   },
   {
    "apartmentKey": "41113-1623",
@@ -16172,7 +16139,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 477
+   "rank": 476
   },
   {
    "apartmentKey": "11305-4255",
@@ -16208,7 +16175,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 478
+   "rank": 477
   },
   {
    "apartmentKey": "11350-22",
@@ -16242,7 +16209,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 479
+   "rank": 478
   },
   {
    "apartmentKey": "41220-3258",
@@ -16274,7 +16241,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 480
+   "rank": 479
   },
   {
    "apartmentKey": "11530-89",
@@ -16306,7 +16273,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 481
+   "rank": 480
   },
   {
    "apartmentKey": "41430-1079",
@@ -16342,7 +16309,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.9,
    "calculationVersion": "v1.1",
-   "rank": 482
+   "rank": 481
   },
   {
    "apartmentKey": "26140-1243",
@@ -16380,7 +16347,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 483
+   "rank": 482
   },
   {
    "apartmentKey": "47130-1157",
@@ -16416,7 +16383,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 484
+   "rank": 483
   },
   {
    "apartmentKey": "41173-15",
@@ -16448,7 +16415,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 42.6,
    "calculationVersion": "v1.1",
-   "rank": 485
+   "rank": 484
   },
   {
    "apartmentKey": "41171-3120",
@@ -16480,7 +16447,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 39.5,
    "calculationVersion": "v1.1",
-   "rank": 486
+   "rank": 485
   },
   {
    "apartmentKey": "11350-117",
@@ -16514,7 +16481,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 49.7,
    "calculationVersion": "v1.1",
-   "rank": 487
+   "rank": 486
   },
   {
    "apartmentKey": "41463-926",
@@ -16551,7 +16518,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 488
+   "rank": 487
   },
   {
    "apartmentKey": "41135-139",
@@ -16585,7 +16552,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 41.8,
    "calculationVersion": "v1.1",
-   "rank": 489
+   "rank": 488
   },
   {
    "apartmentKey": "41595-41590-1568",
@@ -16617,7 +16584,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 58.2,
    "calculationVersion": "v1.1",
-   "rank": 490
+   "rank": 489
   },
   {
    "apartmentKey": "11620-4348",
@@ -16652,7 +16619,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 491
+   "rank": 490
   },
   {
    "apartmentKey": "11290-82",
@@ -16684,7 +16651,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 492
+   "rank": 491
   },
   {
    "apartmentKey": "41113-33",
@@ -16716,7 +16683,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 493
+   "rank": 492
   },
   {
    "apartmentKey": "41465-24",
@@ -16748,7 +16715,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 494
+   "rank": 493
   },
   {
    "apartmentKey": "11305-16",
@@ -16780,7 +16747,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 495
+   "rank": 494
   },
   {
    "apartmentKey": "41593-41590-2279",
@@ -16816,6 +16783,38 @@
    "directTradeWarning": true,
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
+   "calculationVersion": "v1.1",
+   "rank": 495
+  },
+  {
+   "apartmentKey": "41171-73",
+   "aptSeq": "73",
+   "apartmentName": "럭키",
+   "sidoCode": "41",
+   "sggCode": "41171",
+   "areaGroup": 85.0,
+   "buildYear": 1987,
+   "referenceMonth": "202610",
+   "baselineMedian": 550000000,
+   "currentMedian": 590000000.0,
+   "riseAmount": 40000000,
+   "riseRate": 7.27,
+   "baselineTradeCount": 5,
+   "currentTradeCount": 2,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "41171 석수동",
+   "exactAreas": [
+    85.0
+   ],
+   "baselineFloorMedian": 10,
+   "currentFloorMedian": 12.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
    "rank": 496
   },
@@ -18282,38 +18281,6 @@
    "rank": 539
   },
   {
-   "apartmentKey": "41171-73",
-   "aptSeq": "73",
-   "apartmentName": "럭키",
-   "sidoCode": "41",
-   "sggCode": "41171",
-   "areaGroup": 85.0,
-   "buildYear": 1987,
-   "referenceMonth": "202610",
-   "baselineMedian": 552500000.0,
-   "currentMedian": 590000000.0,
-   "riseAmount": 37500000,
-   "riseRate": 6.79,
-   "baselineTradeCount": 6,
-   "currentTradeCount": 2,
-   "confidence": "medium",
-   "warnings": [],
-   "region": "41171 석수동",
-   "exactAreas": [
-    85.0
-   ],
-   "baselineFloorMedian": 9.5,
-   "currentFloorMedian": 12.5,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 85.0,
-   "calculationVersion": "v1.1",
-   "rank": 540
-  },
-  {
    "apartmentKey": "11530-35",
    "aptSeq": "35",
    "apartmentName": "한신",
@@ -18345,7 +18312,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 44.8,
    "calculationVersion": "v1.1",
-   "rank": 541
+   "rank": 540
   },
   {
    "apartmentKey": "41461-2422",
@@ -18380,7 +18347,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 542
+   "rank": 541
   },
   {
    "apartmentKey": "41465-161",
@@ -18412,7 +18379,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 543
+   "rank": 542
   },
   {
    "apartmentKey": "41115-1904",
@@ -18446,7 +18413,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 544
+   "rank": 543
   },
   {
    "apartmentKey": "28237-168",
@@ -18478,7 +18445,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 111.4,
    "calculationVersion": "v1.1",
-   "rank": 545
+   "rank": 544
   },
   {
    "apartmentKey": "41113-1866",
@@ -18512,7 +18479,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 546
+   "rank": 545
   },
   {
    "apartmentKey": "41281-2298",
@@ -18548,7 +18515,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 547
+   "rank": 546
   },
   {
    "apartmentKey": "41192-239",
@@ -18580,7 +18547,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.2,
    "calculationVersion": "v1.1",
-   "rank": 548
+   "rank": 547
   },
   {
    "apartmentKey": "41410-51",
@@ -18612,7 +18579,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 549
+   "rank": 548
   },
   {
    "apartmentKey": "41450-451",
@@ -18648,7 +18615,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 550
+   "rank": 549
   },
   {
    "apartmentKey": "41173-182",
@@ -18680,7 +18647,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 551
+   "rank": 550
   },
   {
    "apartmentKey": "11350-186",
@@ -18714,7 +18681,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 552
+   "rank": 551
   },
   {
    "apartmentKey": "41111-2291",
@@ -18749,7 +18716,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 553
+   "rank": 552
   },
   {
    "apartmentKey": "41597-41590-1824",
@@ -18783,7 +18750,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 83.0,
    "calculationVersion": "v1.1",
-   "rank": 554
+   "rank": 553
   },
   {
    "apartmentKey": "11410-69",
@@ -18815,7 +18782,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 555
+   "rank": 554
   },
   {
    "apartmentKey": "41220-3459",
@@ -18850,7 +18817,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 556
+   "rank": 555
   },
   {
    "apartmentKey": "41410-51",
@@ -18882,7 +18849,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 58.5,
    "calculationVersion": "v1.1",
-   "rank": 557
+   "rank": 556
   },
   {
    "apartmentKey": "41610-6204",
@@ -18916,7 +18883,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 558
+   "rank": 557
   },
   {
    "apartmentKey": "41463-504",
@@ -18950,7 +18917,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 559
+   "rank": 558
   },
   {
    "apartmentKey": "11350-150",
@@ -18982,7 +18949,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 560
+   "rank": 559
   },
   {
    "apartmentKey": "11290-82",
@@ -19016,7 +18983,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 114.8,
    "calculationVersion": "v1.1",
-   "rank": 561
+   "rank": 560
   },
   {
    "apartmentKey": "41192-301",
@@ -19048,7 +19015,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 562
+   "rank": 561
   },
   {
    "apartmentKey": "11545-17",
@@ -19083,7 +19050,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 44.9,
    "calculationVersion": "v1.1",
-   "rank": 563
+   "rank": 562
   },
   {
    "apartmentKey": "41192-8228",
@@ -19118,7 +19085,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 564
+   "rank": 563
   },
   {
    "apartmentKey": "41480-2329",
@@ -19150,7 +19117,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 565
+   "rank": 564
   },
   {
    "apartmentKey": "41360-3901",
@@ -19185,7 +19152,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 52.0,
    "calculationVersion": "v1.1",
-   "rank": 566
+   "rank": 565
   },
   {
    "apartmentKey": "41115-1199",
@@ -19217,7 +19184,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 567
+   "rank": 566
   },
   {
    "apartmentKey": "11500-192",
@@ -19252,7 +19219,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 39.6,
    "calculationVersion": "v1.1",
-   "rank": 568
+   "rank": 567
   },
   {
    "apartmentKey": "41281-2530",
@@ -19286,7 +19253,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 569
+   "rank": 568
   },
   {
    "apartmentKey": "41192-308",
@@ -19323,7 +19290,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 134.9,
    "calculationVersion": "v1.1",
-   "rank": 570
+   "rank": 569
   },
   {
    "apartmentKey": "41281-3095",
@@ -19357,7 +19324,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.5,
    "calculationVersion": "v1.1",
-   "rank": 571
+   "rank": 570
   },
   {
    "apartmentKey": "41597-41590-1061",
@@ -19393,7 +19360,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 75.9,
    "calculationVersion": "v1.1",
-   "rank": 572
+   "rank": 571
   },
   {
    "apartmentKey": "41610-7396",
@@ -19427,7 +19394,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 63.8,
    "calculationVersion": "v1.1",
-   "rank": 573
+   "rank": 572
   },
   {
    "apartmentKey": "36110-421",
@@ -19463,7 +19430,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 574
+   "rank": 573
   },
   {
    "apartmentKey": "41360-3385",
@@ -19497,7 +19464,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 575
+   "rank": 574
   },
   {
    "apartmentKey": "11350-35",
@@ -19529,7 +19496,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 45.8,
    "calculationVersion": "v1.1",
-   "rank": 576
+   "rank": 575
   },
   {
    "apartmentKey": "41410-42",
@@ -19561,7 +19528,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 101.9,
    "calculationVersion": "v1.1",
-   "rank": 577
+   "rank": 576
   },
   {
    "apartmentKey": "41597-41590-1570",
@@ -19597,7 +19564,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 578
+   "rank": 577
   },
   {
    "apartmentKey": "41281-76",
@@ -19629,7 +19596,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 579
+   "rank": 578
   },
   {
    "apartmentKey": "41430-1118",
@@ -19661,7 +19628,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 580
+   "rank": 579
   },
   {
    "apartmentKey": "41117-290",
@@ -19695,7 +19662,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 122.4,
    "calculationVersion": "v1.1",
-   "rank": 581
+   "rank": 580
   },
   {
    "apartmentKey": "41410-54",
@@ -19727,7 +19694,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 58.5,
    "calculationVersion": "v1.1",
-   "rank": 582
+   "rank": 581
   },
   {
    "apartmentKey": "28200-4553",
@@ -19763,7 +19730,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 583
+   "rank": 582
   },
   {
    "apartmentKey": "41115-1826",
@@ -19798,7 +19765,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 584
+   "rank": 583
   },
   {
    "apartmentKey": "11260-52",
@@ -19832,7 +19799,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 39.8,
    "calculationVersion": "v1.1",
-   "rank": 585
+   "rank": 584
   },
   {
    "apartmentKey": "11470-83",
@@ -19867,7 +19834,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 43.2,
    "calculationVersion": "v1.1",
-   "rank": 586
+   "rank": 585
   },
   {
    "apartmentKey": "41287-16",
@@ -19899,7 +19866,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.3,
    "calculationVersion": "v1.1",
-   "rank": 587
+   "rank": 586
   },
   {
    "apartmentKey": "36110-344",
@@ -19935,7 +19902,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 588
+   "rank": 587
   },
   {
    "apartmentKey": "11620-28",
@@ -19969,7 +19936,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.6,
    "calculationVersion": "v1.1",
-   "rank": 589
+   "rank": 588
   },
   {
    "apartmentKey": "11350-115",
@@ -20003,7 +19970,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 44.1,
    "calculationVersion": "v1.1",
-   "rank": 590
+   "rank": 589
   },
   {
    "apartmentKey": "41410-7",
@@ -20038,7 +20005,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 99.8,
    "calculationVersion": "v1.1",
-   "rank": 591
+   "rank": 590
   },
   {
    "apartmentKey": "41117-75",
@@ -20072,7 +20039,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 592
+   "rank": 591
   },
   {
    "apartmentKey": "41310-20",
@@ -20107,7 +20074,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 593
+   "rank": 592
   },
   {
    "apartmentKey": "41430-817",
@@ -20139,7 +20106,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 594
+   "rank": 593
   },
   {
    "apartmentKey": "11290-3622",
@@ -20171,7 +20138,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 595
+   "rank": 594
   },
   {
    "apartmentKey": "44200-725",
@@ -20205,7 +20172,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 596
+   "rank": 595
   },
   {
    "apartmentKey": "41117-287",
@@ -20237,7 +20204,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 597
+   "rank": 596
   },
   {
    "apartmentKey": "41135-120",
@@ -20271,7 +20238,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.7,
    "calculationVersion": "v1.1",
-   "rank": 598
+   "rank": 597
   },
   {
    "apartmentKey": "11305-46",
@@ -20303,7 +20270,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 599
+   "rank": 598
   },
   {
    "apartmentKey": "11530-3391",
@@ -20338,7 +20305,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 600
+   "rank": 599
   },
   {
    "apartmentKey": "41173-39",
@@ -20370,7 +20337,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 50.0,
    "calculationVersion": "v1.1",
-   "rank": 601
+   "rank": 600
   },
   {
    "apartmentKey": "41465-83",
@@ -20404,7 +20371,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 602
+   "rank": 601
   },
   {
    "apartmentKey": "41113-1907",
@@ -20441,7 +20408,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 603
+   "rank": 602
   },
   {
    "apartmentKey": "41410-54",
@@ -20475,7 +20442,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.7,
    "calculationVersion": "v1.1",
-   "rank": 604
+   "rank": 603
   },
   {
    "apartmentKey": "11500-6919",
@@ -20510,7 +20477,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 605
+   "rank": 604
   },
   {
    "apartmentKey": "41410-25",
@@ -20545,7 +20512,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 606
+   "rank": 605
   },
   {
    "apartmentKey": "11620-54",
@@ -20579,7 +20546,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.5,
    "calculationVersion": "v1.1",
-   "rank": 607
+   "rank": 606
   },
   {
    "apartmentKey": "41465-281",
@@ -20613,7 +20580,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 148.7,
    "calculationVersion": "v1.1",
-   "rank": 608
+   "rank": 607
   },
   {
    "apartmentKey": "41113-2247",
@@ -20645,7 +20612,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 97.6,
    "calculationVersion": "v1.1",
-   "rank": 609
+   "rank": 608
   },
   {
    "apartmentKey": "41273-2319",
@@ -20680,7 +20647,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 610
+   "rank": 609
   },
   {
    "apartmentKey": "27140-2243",
@@ -20716,7 +20683,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 611
+   "rank": 610
   },
   {
    "apartmentKey": "11500-193",
@@ -20748,7 +20715,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 39.8,
    "calculationVersion": "v1.1",
-   "rank": 612
+   "rank": 611
   },
   {
    "apartmentKey": "11410-71",
@@ -20782,7 +20749,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.3,
    "calculationVersion": "v1.1",
-   "rank": 613
+   "rank": 612
   },
   {
    "apartmentKey": "41173-66",
@@ -20814,7 +20781,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.7,
    "calculationVersion": "v1.1",
-   "rank": 614
+   "rank": 613
   },
   {
    "apartmentKey": "41310-1",
@@ -20846,7 +20813,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 83.9,
    "calculationVersion": "v1.1",
-   "rank": 615
+   "rank": 614
   },
   {
    "apartmentKey": "41595-41590-2186",
@@ -20880,7 +20847,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 616
+   "rank": 615
   },
   {
    "apartmentKey": "11410-82",
@@ -20912,7 +20879,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 617
+   "rank": 616
   },
   {
    "apartmentKey": "11350-120",
@@ -20946,7 +20913,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 49.9,
    "calculationVersion": "v1.1",
-   "rank": 618
+   "rank": 617
   },
   {
    "apartmentKey": "41192-234",
@@ -20980,7 +20947,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 619
+   "rank": 618
   },
   {
    "apartmentKey": "41111-1610",
@@ -21012,7 +20979,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 620
+   "rank": 619
   },
   {
    "apartmentKey": "41465-113",
@@ -21046,6 +21013,38 @@
    "directTradeWarning": false,
    "compositionWarning": true,
    "exclusiveAreaGroup": 138.7,
+   "calculationVersion": "v1.1",
+   "rank": 620
+  },
+  {
+   "apartmentKey": "41173-66",
+   "aptSeq": "66",
+   "apartmentName": "한가람(세경)",
+   "sidoCode": "41",
+   "sggCode": "41173",
+   "areaGroup": 51.8,
+   "buildYear": 1996,
+   "referenceMonth": "202610",
+   "baselineMedian": 800000000,
+   "currentMedian": 849000000,
+   "riseAmount": 49000000,
+   "riseRate": 6.13,
+   "baselineTradeCount": 15,
+   "currentTradeCount": 7,
+   "confidence": "high",
+   "warnings": [],
+   "region": "41173 관양동",
+   "exactAreas": [
+    51.75
+   ],
+   "baselineFloorMedian": 8,
+   "currentFloorMedian": 10,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 51.8,
    "calculationVersion": "v1.1",
    "rank": 621
   },
@@ -24254,6 +24253,38 @@
    "rank": 716
   },
   {
+   "apartmentKey": "41570-624",
+   "aptSeq": "624",
+   "apartmentName": "수기마을힐스테이트2단지",
+   "sidoCode": "41",
+   "sggCode": "41570",
+   "areaGroup": 84.8,
+   "buildYear": 2008,
+   "referenceMonth": "202610",
+   "baselineMedian": 660000000,
+   "currentMedian": 695000000,
+   "riseAmount": 35000000,
+   "riseRate": 5.3,
+   "baselineTradeCount": 5,
+   "currentTradeCount": 3,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "41570 고촌읍 신곡리",
+   "exactAreas": [
+    84.85
+   ],
+   "baselineFloorMedian": 6,
+   "currentFloorMedian": 7,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 84.8,
+   "calculationVersion": "v1.1",
+   "rank": 717
+  },
+  {
    "apartmentKey": "41173-97",
    "aptSeq": "97",
    "apartmentName": "귀인마을현대홈타운",
@@ -24285,7 +24316,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 80.4,
    "calculationVersion": "v1.1",
-   "rank": 717
+   "rank": 718
   },
   {
    "apartmentKey": "11305-6",
@@ -24320,7 +24351,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 718
+   "rank": 719
   },
   {
    "apartmentKey": "11350-36",
@@ -24355,7 +24386,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.5,
    "calculationVersion": "v1.1",
-   "rank": 719
+   "rank": 720
   },
   {
    "apartmentKey": "41597-41590-1498",
@@ -24387,7 +24418,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 720
+   "rank": 721
   },
   {
    "apartmentKey": "11530-90",
@@ -24419,7 +24450,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 721
+   "rank": 722
   },
   {
    "apartmentKey": "41410-1322",
@@ -24455,7 +24486,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 722
+   "rank": 723
   },
   {
    "apartmentKey": "41210-35",
@@ -24489,7 +24520,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 723
+   "rank": 724
   },
   {
    "apartmentKey": "26350-2107",
@@ -24525,7 +24556,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 724
+   "rank": 725
   },
   {
    "apartmentKey": "41173-67",
@@ -24557,7 +24588,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 725
+   "rank": 726
   },
   {
    "apartmentKey": "41450-11",
@@ -24589,7 +24620,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.6,
    "calculationVersion": "v1.1",
-   "rank": 726
+   "rank": 727
   },
   {
    "apartmentKey": "48123-154",
@@ -24624,7 +24655,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 76.0,
    "calculationVersion": "v1.1",
-   "rank": 727
+   "rank": 728
   },
   {
    "apartmentKey": "11350-120",
@@ -24658,7 +24689,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 39.8,
    "calculationVersion": "v1.1",
-   "rank": 728
+   "rank": 729
   },
   {
    "apartmentKey": "36110-399",
@@ -24694,7 +24725,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 729
+   "rank": 730
   },
   {
    "apartmentKey": "11440-32",
@@ -24728,7 +24759,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 730
+   "rank": 731
   },
   {
    "apartmentKey": "41390-2655",
@@ -24764,7 +24795,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 731
+   "rank": 732
   },
   {
    "apartmentKey": "11560-56",
@@ -24796,7 +24827,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 58.5,
    "calculationVersion": "v1.1",
-   "rank": 732
+   "rank": 733
   },
   {
    "apartmentKey": "41171-87",
@@ -24828,7 +24859,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 733
+   "rank": 734
   },
   {
    "apartmentKey": "11350-182",
@@ -24862,7 +24893,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 734
+   "rank": 735
   },
   {
    "apartmentKey": "11380-6",
@@ -24894,7 +24925,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 735
+   "rank": 736
   },
   {
    "apartmentKey": "41465-141",
@@ -24926,7 +24957,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 133.1,
    "calculationVersion": "v1.1",
-   "rank": 736
+   "rank": 737
   },
   {
    "apartmentKey": "11500-6919",
@@ -24958,7 +24989,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 128.8,
    "calculationVersion": "v1.1",
-   "rank": 737
+   "rank": 738
   },
   {
    "apartmentKey": "41115-60",
@@ -24990,7 +25021,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.2,
    "calculationVersion": "v1.1",
-   "rank": 738
+   "rank": 739
   },
   {
    "apartmentKey": "11350-2313",
@@ -25025,7 +25056,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 75.0,
    "calculationVersion": "v1.1",
-   "rank": 739
+   "rank": 740
   },
   {
    "apartmentKey": "30170-93",
@@ -25057,7 +25088,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 126.5,
    "calculationVersion": "v1.1",
-   "rank": 740
+   "rank": 741
   },
   {
    "apartmentKey": "41281-2285",
@@ -25092,7 +25123,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 741
+   "rank": 742
   },
   {
    "apartmentKey": "11620-58",
@@ -25124,7 +25155,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 82.2,
    "calculationVersion": "v1.1",
-   "rank": 742
+   "rank": 743
   },
   {
    "apartmentKey": "52111-654",
@@ -25159,7 +25190,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 743
+   "rank": 744
   },
   {
    "apartmentKey": "41194-11581",
@@ -25195,7 +25226,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 67.9,
    "calculationVersion": "v1.1",
-   "rank": 744
+   "rank": 745
   },
   {
    "apartmentKey": "11230-64",
@@ -25231,7 +25262,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 40.0,
    "calculationVersion": "v1.1",
-   "rank": 745
+   "rank": 746
   },
   {
    "apartmentKey": "48123-156",
@@ -25266,7 +25297,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 76.0,
    "calculationVersion": "v1.1",
-   "rank": 746
+   "rank": 747
   },
   {
    "apartmentKey": "11590-38",
@@ -25300,7 +25331,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.3,
    "calculationVersion": "v1.1",
-   "rank": 747
+   "rank": 748
   },
   {
    "apartmentKey": "41465-297",
@@ -25334,7 +25365,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 157.1,
    "calculationVersion": "v1.1",
-   "rank": 748
+   "rank": 749
   },
   {
    "apartmentKey": "41194-339",
@@ -25369,7 +25400,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 140.9,
    "calculationVersion": "v1.1",
-   "rank": 749
+   "rank": 750
   },
   {
    "apartmentKey": "41173-217",
@@ -25401,7 +25432,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.7,
    "calculationVersion": "v1.1",
-   "rank": 750
+   "rank": 751
   },
   {
    "apartmentKey": "11380-9188",
@@ -25433,7 +25464,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.4,
    "calculationVersion": "v1.1",
-   "rank": 751
+   "rank": 752
   },
   {
    "apartmentKey": "41173-2108",
@@ -25469,7 +25500,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 752
+   "rank": 753
   },
   {
    "apartmentKey": "41220-3578",
@@ -25504,7 +25535,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 753
+   "rank": 754
   },
   {
    "apartmentKey": "41113-2122",
@@ -25538,7 +25569,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 754
+   "rank": 755
   },
   {
    "apartmentKey": "41111-2267",
@@ -25570,7 +25601,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 755
+   "rank": 756
   },
   {
    "apartmentKey": "41135-223",
@@ -25604,7 +25635,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 41.9,
    "calculationVersion": "v1.1",
-   "rank": 756
+   "rank": 757
   },
   {
    "apartmentKey": "11470-151",
@@ -25636,7 +25667,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 757
+   "rank": 758
   },
   {
    "apartmentKey": "41111-48",
@@ -25668,7 +25699,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 758
+   "rank": 759
   },
   {
    "apartmentKey": "41390-2644",
@@ -25702,7 +25733,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 759
+   "rank": 760
   },
   {
    "apartmentKey": "41593-41590-2122",
@@ -25734,7 +25765,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 760
+   "rank": 761
   },
   {
    "apartmentKey": "41465-23",
@@ -25768,7 +25799,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 761
+   "rank": 762
   },
   {
    "apartmentKey": "41360-3698",
@@ -25803,7 +25834,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 762
+   "rank": 763
   },
   {
    "apartmentKey": "41465-175",
@@ -25837,7 +25868,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 763
+   "rank": 764
   },
   {
    "apartmentKey": "11260-46",
@@ -25871,7 +25902,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 50.4,
    "calculationVersion": "v1.1",
-   "rank": 764
+   "rank": 765
   },
   {
    "apartmentKey": "41117-323",
@@ -25905,7 +25936,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.6,
    "calculationVersion": "v1.1",
-   "rank": 765
+   "rank": 766
   },
   {
    "apartmentKey": "41131-1578",
@@ -25939,7 +25970,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 766
+   "rank": 767
   },
   {
    "apartmentKey": "41450-426",
@@ -25973,7 +26004,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 52.3,
    "calculationVersion": "v1.1",
-   "rank": 767
+   "rank": 768
   },
   {
    "apartmentKey": "41173-2100",
@@ -26007,7 +26038,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.5,
    "calculationVersion": "v1.1",
-   "rank": 768
+   "rank": 769
   },
   {
    "apartmentKey": "41465-21",
@@ -26039,7 +26070,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 769
+   "rank": 770
   },
   {
    "apartmentKey": "41281-2329",
@@ -26076,7 +26107,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 770
+   "rank": 771
   },
   {
    "apartmentKey": "41597-41590-1682",
@@ -26108,7 +26139,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 74.9,
    "calculationVersion": "v1.1",
-   "rank": 771
+   "rank": 772
   },
   {
    "apartmentKey": "41310-1140",
@@ -26143,7 +26174,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 772
+   "rank": 773
   },
   {
    "apartmentKey": "36110-348",
@@ -26178,7 +26209,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 773
+   "rank": 774
   },
   {
    "apartmentKey": "41390-2502",
@@ -26210,7 +26241,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 115.3,
    "calculationVersion": "v1.1",
-   "rank": 774
+   "rank": 775
   },
   {
    "apartmentKey": "41192-314",
@@ -26244,7 +26275,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 775
+   "rank": 776
   },
   {
    "apartmentKey": "41360-3052",
@@ -26279,7 +26310,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 776
+   "rank": 777
   },
   {
    "apartmentKey": "11545-2262",
@@ -26313,7 +26344,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 777
+   "rank": 778
   },
   {
    "apartmentKey": "41210-3249",
@@ -26347,7 +26378,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 778
+   "rank": 779
   },
   {
    "apartmentKey": "41360-3834",
@@ -26379,7 +26410,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 66.8,
    "calculationVersion": "v1.1",
-   "rank": 779
+   "rank": 780
   },
   {
    "apartmentKey": "41465-268",
@@ -26413,7 +26444,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 780
+   "rank": 781
   },
   {
    "apartmentKey": "41610-6566",
@@ -26448,7 +26479,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 75.0,
    "calculationVersion": "v1.1",
-   "rank": 781
+   "rank": 782
   },
   {
    "apartmentKey": "41595-41590-2184",
@@ -26480,7 +26511,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 782
+   "rank": 783
   },
   {
    "apartmentKey": "31140-57",
@@ -26512,7 +26543,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 783
+   "rank": 784
   },
   {
    "apartmentKey": "41135-227",
@@ -26544,7 +26575,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 48.8,
    "calculationVersion": "v1.1",
-   "rank": 784
+   "rank": 785
   },
   {
    "apartmentKey": "41450-354",
@@ -26576,7 +26607,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 75.0,
    "calculationVersion": "v1.1",
-   "rank": 785
+   "rank": 786
   },
   {
    "apartmentKey": "41117-70",
@@ -26610,7 +26641,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 786
+   "rank": 787
   },
   {
    "apartmentKey": "30170-1175",
@@ -26644,7 +26675,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 72.5,
    "calculationVersion": "v1.1",
-   "rank": 787
+   "rank": 788
   },
   {
    "apartmentKey": "41465-105",
@@ -26676,7 +26707,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 120.0,
    "calculationVersion": "v1.1",
-   "rank": 788
+   "rank": 789
   },
   {
    "apartmentKey": "11620-95",
@@ -26708,7 +26739,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 789
+   "rank": 790
   },
   {
    "apartmentKey": "41430-1048",
@@ -26744,7 +26775,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 790
+   "rank": 791
   },
   {
    "apartmentKey": "41192-9838",
@@ -26780,7 +26811,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 70.0,
    "calculationVersion": "v1.1",
-   "rank": 791
+   "rank": 792
   },
   {
    "apartmentKey": "26500-2455",
@@ -26814,7 +26845,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.1,
    "calculationVersion": "v1.1",
-   "rank": 792
+   "rank": 793
   },
   {
    "apartmentKey": "41465-162",
@@ -26848,7 +26879,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 134.5,
    "calculationVersion": "v1.1",
-   "rank": 793
+   "rank": 794
   },
   {
    "apartmentKey": "41430-1053",
@@ -26879,38 +26910,6 @@
    "directTradeWarning": false,
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
-   "calculationVersion": "v1.1",
-   "rank": 794
-  },
-  {
-   "apartmentKey": "41570-624",
-   "aptSeq": "624",
-   "apartmentName": "수기마을힐스테이트2단지",
-   "sidoCode": "41",
-   "sggCode": "41570",
-   "areaGroup": 84.8,
-   "buildYear": 2008,
-   "referenceMonth": "202610",
-   "baselineMedian": 660000000,
-   "currentMedian": 690000000.0,
-   "riseAmount": 30000000,
-   "riseRate": 4.55,
-   "baselineTradeCount": 5,
-   "currentTradeCount": 4,
-   "confidence": "medium",
-   "warnings": [],
-   "region": "41570 고촌읍 신곡리",
-   "exactAreas": [
-    84.85
-   ],
-   "baselineFloorMedian": 6,
-   "currentFloorMedian": 6.5,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
    "rank": 795
   },
@@ -27979,41 +27978,6 @@
    "rank": 827
   },
   {
-   "apartmentKey": "41117-234",
-   "aptSeq": "234",
-   "apartmentName": "매탄위브하늘채",
-   "sidoCode": "41",
-   "sggCode": "41117",
-   "areaGroup": 84.8,
-   "buildYear": 2008,
-   "referenceMonth": "202610",
-   "baselineMedian": 820000000,
-   "currentMedian": 853500000.0,
-   "riseAmount": 33500000,
-   "riseRate": 4.09,
-   "baselineTradeCount": 15,
-   "currentTradeCount": 6,
-   "confidence": "medium",
-   "warnings": [
-    "서로 다른 세부 전용면적 혼합"
-   ],
-   "region": "41117 매탄동",
-   "exactAreas": [
-    84.7807,
-    84.818
-   ],
-   "baselineFloorMedian": 8,
-   "currentFloorMedian": 11.0,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 84.8,
-   "calculationVersion": "v1.1",
-   "rank": 828
-  },
-  {
    "apartmentKey": "11350-140",
    "aptSeq": "140",
    "apartmentName": "미성",
@@ -28045,7 +28009,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 33.3,
    "calculationVersion": "v1.1",
-   "rank": 829
+   "rank": 828
   },
   {
    "apartmentKey": "11500-56",
@@ -28080,7 +28044,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 37.7,
    "calculationVersion": "v1.1",
-   "rank": 830
+   "rank": 829
   },
   {
    "apartmentKey": "11320-58",
@@ -28115,7 +28079,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 831
+   "rank": 830
   },
   {
    "apartmentKey": "11545-2",
@@ -28149,7 +28113,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 832
+   "rank": 831
   },
   {
    "apartmentKey": "41117-245",
@@ -28181,7 +28145,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 111.1,
    "calculationVersion": "v1.1",
-   "rank": 833
+   "rank": 832
   },
   {
    "apartmentKey": "41173-108",
@@ -28213,7 +28177,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 834
+   "rank": 833
   },
   {
    "apartmentKey": "41450-384",
@@ -28248,7 +28212,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 75.0,
    "calculationVersion": "v1.1",
-   "rank": 835
+   "rank": 834
   },
   {
    "apartmentKey": "41117-33",
@@ -28282,7 +28246,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 134.8,
    "calculationVersion": "v1.1",
-   "rank": 836
+   "rank": 835
   },
   {
    "apartmentKey": "41117-34",
@@ -28317,7 +28281,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 837
+   "rank": 836
   },
   {
    "apartmentKey": "41430-50",
@@ -28352,7 +28316,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 838
+   "rank": 837
   },
   {
    "apartmentKey": "41117-264",
@@ -28389,7 +28353,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 839
+   "rank": 838
   },
   {
    "apartmentKey": "11710-83",
@@ -28421,7 +28385,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 39.7,
    "calculationVersion": "v1.1",
-   "rank": 840
+   "rank": 839
   },
   {
    "apartmentKey": "41465-280",
@@ -28455,7 +28419,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 841
+   "rank": 840
   },
   {
    "apartmentKey": "41450-354",
@@ -28491,7 +28455,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 842
+   "rank": 841
   },
   {
    "apartmentKey": "11560-1875",
@@ -28527,7 +28491,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 843
+   "rank": 842
   },
   {
    "apartmentKey": "11545-2479",
@@ -28561,7 +28525,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.4,
    "calculationVersion": "v1.1",
-   "rank": 844
+   "rank": 843
   },
   {
    "apartmentKey": "11290-57",
@@ -28595,7 +28559,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 845
+   "rank": 844
   },
   {
    "apartmentKey": "41597-41590-1365",
@@ -28630,7 +28594,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 846
+   "rank": 845
   },
   {
    "apartmentKey": "41173-2108",
@@ -28665,7 +28629,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 847
+   "rank": 846
   },
   {
    "apartmentKey": "41465-282",
@@ -28697,7 +28661,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.2,
    "calculationVersion": "v1.1",
-   "rank": 848
+   "rank": 847
   },
   {
    "apartmentKey": "41450-328",
@@ -28732,7 +28696,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 74.9,
    "calculationVersion": "v1.1",
-   "rank": 849
+   "rank": 848
   },
   {
    "apartmentKey": "41360-3340",
@@ -28768,7 +28732,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.5,
    "calculationVersion": "v1.1",
-   "rank": 850
+   "rank": 849
   },
   {
    "apartmentKey": "41131-1711",
@@ -28804,7 +28768,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 851
+   "rank": 850
   },
   {
    "apartmentKey": "41135-120",
@@ -28836,7 +28800,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 67.4,
    "calculationVersion": "v1.1",
-   "rank": 852
+   "rank": 851
   },
   {
    "apartmentKey": "41210-3255",
@@ -28868,7 +28832,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 853
+   "rank": 852
   },
   {
    "apartmentKey": "41133-9",
@@ -28902,7 +28866,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 854
+   "rank": 853
   },
   {
    "apartmentKey": "41135-452",
@@ -28937,7 +28901,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 855
+   "rank": 854
   },
   {
    "apartmentKey": "41135-224",
@@ -28971,7 +28935,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 58.2,
    "calculationVersion": "v1.1",
-   "rank": 856
+   "rank": 855
   },
   {
    "apartmentKey": "11500-6753",
@@ -29006,7 +28970,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 857
+   "rank": 856
   },
   {
    "apartmentKey": "41131-1652",
@@ -29038,7 +29002,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 67.9,
    "calculationVersion": "v1.1",
-   "rank": 858
+   "rank": 857
   },
   {
    "apartmentKey": "41210-3251",
@@ -29072,7 +29036,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 859
+   "rank": 858
   },
   {
    "apartmentKey": "41131-1642",
@@ -29106,7 +29070,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 860
+   "rank": 859
   },
   {
    "apartmentKey": "41173-87",
@@ -29140,7 +29104,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 861
+   "rank": 860
   },
   {
    "apartmentKey": "11440-135",
@@ -29174,7 +29138,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 862
+   "rank": 861
   },
   {
    "apartmentKey": "41450-215",
@@ -29206,7 +29170,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 863
+   "rank": 862
   },
   {
    "apartmentKey": "11260-33",
@@ -29240,7 +29204,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 864
+   "rank": 863
   },
   {
    "apartmentKey": "36110-351",
@@ -29275,7 +29239,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 98.2,
    "calculationVersion": "v1.1",
-   "rank": 865
+   "rank": 864
   },
   {
    "apartmentKey": "41597-41590-1770",
@@ -29307,7 +29271,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 866
+   "rank": 865
   },
   {
    "apartmentKey": "41210-64",
@@ -29343,7 +29307,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 50.0,
    "calculationVersion": "v1.1",
-   "rank": 867
+   "rank": 866
   },
   {
    "apartmentKey": "26350-2229",
@@ -29375,7 +29339,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.1,
    "calculationVersion": "v1.1",
-   "rank": 868
+   "rank": 867
   },
   {
    "apartmentKey": "41117-293",
@@ -29407,7 +29371,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 869
+   "rank": 868
   },
   {
    "apartmentKey": "41173-2077",
@@ -29439,7 +29403,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 870
+   "rank": 869
   },
   {
    "apartmentKey": "41360-3737",
@@ -29471,7 +29435,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 82.2,
    "calculationVersion": "v1.1",
-   "rank": 871
+   "rank": 870
   },
   {
    "apartmentKey": "11530-91",
@@ -29503,7 +29467,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 872
+   "rank": 871
   },
   {
    "apartmentKey": "41192-310",
@@ -29535,7 +29499,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 130.4,
    "calculationVersion": "v1.1",
-   "rank": 873
+   "rank": 872
   },
   {
    "apartmentKey": "11530-92",
@@ -29567,7 +29531,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.5,
    "calculationVersion": "v1.1",
-   "rank": 874
+   "rank": 873
   },
   {
    "apartmentKey": "26470-3048",
@@ -29602,7 +29566,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 875
+   "rank": 874
   },
   {
    "apartmentKey": "41281-3177",
@@ -29638,7 +29602,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 876
+   "rank": 875
   },
   {
    "apartmentKey": "11590-3954",
@@ -29675,7 +29639,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 877
+   "rank": 876
   },
   {
    "apartmentKey": "41360-3935",
@@ -29710,7 +29674,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 878
+   "rank": 877
   },
   {
    "apartmentKey": "41463-601",
@@ -29744,7 +29708,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 879
+   "rank": 878
   },
   {
    "apartmentKey": "41360-3696",
@@ -29781,7 +29745,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 880
+   "rank": 879
   },
   {
    "apartmentKey": "41173-2107",
@@ -29813,7 +29777,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 881
+   "rank": 880
   },
   {
    "apartmentKey": "11350-78",
@@ -29847,7 +29811,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.6,
    "calculationVersion": "v1.1",
-   "rank": 882
+   "rank": 881
   },
   {
    "apartmentKey": "11620-21",
@@ -29881,7 +29845,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 883
+   "rank": 882
   },
   {
    "apartmentKey": "41463-940",
@@ -29917,7 +29881,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 884
+   "rank": 883
   },
   {
    "apartmentKey": "11290-74",
@@ -29951,42 +29915,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 885
-  },
-  {
-   "apartmentKey": "41430-1074",
-   "aptSeq": "1074",
-   "apartmentName": "인덕원푸르지오엘센트로",
-   "sidoCode": "41",
-   "sggCode": "41430",
-   "areaGroup": 85.0,
-   "buildYear": 2019,
-   "referenceMonth": "202610",
-   "baselineMedian": 1597500000.0,
-   "currentMedian": 1652500000.0,
-   "riseAmount": 55000000,
-   "riseRate": 3.44,
-   "baselineTradeCount": 4,
-   "currentTradeCount": 2,
-   "confidence": "low",
-   "warnings": [
-    "서로 다른 세부 전용면적 혼합"
-   ],
-   "region": "41430 포일동",
-   "exactAreas": [
-    84.9858,
-    84.9891
-   ],
-   "baselineFloorMedian": 23.0,
-   "currentFloorMedian": 19.5,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 85.0,
-   "calculationVersion": "v1.1",
-   "rank": 886
+   "rank": 884
   },
   {
    "apartmentKey": "11740-1",
@@ -30018,7 +29947,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 83.5,
    "calculationVersion": "v1.1",
-   "rank": 887
+   "rank": 885
   },
   {
    "apartmentKey": "41465-284",
@@ -30050,7 +29979,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 148.7,
    "calculationVersion": "v1.1",
-   "rank": 888
+   "rank": 886
   },
   {
    "apartmentKey": "11560-1955",
@@ -30087,7 +30016,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.7,
    "calculationVersion": "v1.1",
-   "rank": 889
+   "rank": 887
   },
   {
    "apartmentKey": "11710-9347",
@@ -30121,7 +30050,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 890
+   "rank": 888
   },
   {
    "apartmentKey": "11740-4672",
@@ -30155,7 +30084,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 891
+   "rank": 889
   },
   {
    "apartmentKey": "41281-3426",
@@ -30190,7 +30119,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 892
+   "rank": 890
   },
   {
    "apartmentKey": "41450-305",
@@ -30227,7 +30156,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 893
+   "rank": 891
   },
   {
    "apartmentKey": "26350-8",
@@ -30261,7 +30190,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 894
+   "rank": 892
   },
   {
    "apartmentKey": "41465-468",
@@ -30296,7 +30225,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 61.8,
    "calculationVersion": "v1.1",
-   "rank": 895
+   "rank": 893
   },
   {
    "apartmentKey": "41450-338",
@@ -30331,7 +30260,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 896
+   "rank": 894
   },
   {
    "apartmentKey": "11740-2802",
@@ -30366,7 +30295,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 102.3,
    "calculationVersion": "v1.1",
-   "rank": 897
+   "rank": 895
   },
   {
    "apartmentKey": "11530-17",
@@ -30400,7 +30329,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 898
+   "rank": 896
   },
   {
    "apartmentKey": "41465-485",
@@ -30434,7 +30363,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 116.9,
    "calculationVersion": "v1.1",
-   "rank": 899
+   "rank": 897
   },
   {
    "apartmentKey": "43113-426",
@@ -30466,7 +30395,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 152.7,
    "calculationVersion": "v1.1",
-   "rank": 900
+   "rank": 898
   },
   {
    "apartmentKey": "41450-391",
@@ -30502,7 +30431,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 93.0,
    "calculationVersion": "v1.1",
-   "rank": 901
+   "rank": 899
   },
   {
    "apartmentKey": "11470-5630",
@@ -30537,7 +30466,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 902
+   "rank": 900
   },
   {
    "apartmentKey": "41450-216",
@@ -30571,7 +30500,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 102.0,
    "calculationVersion": "v1.1",
-   "rank": 903
+   "rank": 901
   },
   {
    "apartmentKey": "11350-139",
@@ -30603,7 +30532,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 51.5,
    "calculationVersion": "v1.1",
-   "rank": 904
+   "rank": 902
   }
  ]
 }

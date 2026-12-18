@@ -3,7 +3,7 @@
  "referenceMonth": "202611",
  "status": "provisional",
  "validationStatus": "valid",
- "generatedAt": "2026-12-14T17:40:04.582528+09:00",
+ "generatedAt": "2026-12-19T07:49:05.832895+09:00",
  "calculationVersion": "v1.1",
  "schemaVersion": "v1.0",
  "includedSidoCodes": [
@@ -64,12 +64,12 @@
   "11740"
  ],
  "failedSggCodes": [],
- "rawTradeCount": 3243,
- "validTradeCount": 3192,
- "cancelledTradeCount": 51,
- "directTradeCount": 210,
- "candidateGroupCount": 2295,
- "filteredOutGroupCount": 2196,
+ "rawTradeCount": 3518,
+ "validTradeCount": 3454,
+ "cancelledTradeCount": 64,
+ "directTradeCount": 212,
+ "candidateGroupCount": 2422,
+ "filteredOutGroupCount": 2315,
  "items": [
   {
    "apartmentKey": "11290-3511",
@@ -108,40 +108,6 @@
    "rank": 1
   },
   {
-   "apartmentKey": "11560-2267",
-   "aptSeq": "2267",
-   "apartmentName": "영등포자이르네",
-   "sidoCode": "11",
-   "sggCode": "11560",
-   "areaGroup": 49.0,
-   "buildYear": 2022,
-   "referenceMonth": "202611",
-   "baselineMedian": 700000000,
-   "currentMedian": 797500000.0,
-   "riseAmount": 97500000,
-   "riseRate": 13.93,
-   "baselineTradeCount": 5,
-   "currentTradeCount": 2,
-   "confidence": "low",
-   "warnings": [
-    "직거래 포함 이력 존재"
-   ],
-   "region": "11560 대림동",
-   "exactAreas": [
-    49.01
-   ],
-   "baselineFloorMedian": 5.5,
-   "currentFloorMedian": 10.5,
-   "baselineDirectTradeCount": 1,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": true,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 49.0,
-   "calculationVersion": "v1.1",
-   "rank": 2
-  },
-  {
    "apartmentKey": "11320-100",
    "aptSeq": "100",
    "apartmentName": "주공17단지",
@@ -173,7 +139,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 36.3,
    "calculationVersion": "v1.1",
-   "rank": 3
+   "rank": 2
   },
   {
    "apartmentKey": "11500-209",
@@ -204,6 +170,40 @@
    "directTradeWarning": false,
    "compositionWarning": false,
    "exclusiveAreaGroup": 40.0,
+   "calculationVersion": "v1.1",
+   "rank": 3
+  },
+  {
+   "apartmentKey": "11560-2267",
+   "aptSeq": "2267",
+   "apartmentName": "영등포자이르네",
+   "sidoCode": "11",
+   "sggCode": "11560",
+   "areaGroup": 49.0,
+   "buildYear": 2022,
+   "referenceMonth": "202611",
+   "baselineMedian": 700000000,
+   "currentMedian": 795000000,
+   "riseAmount": 95000000,
+   "riseRate": 13.57,
+   "baselineTradeCount": 5,
+   "currentTradeCount": 3,
+   "confidence": "low",
+   "warnings": [
+    "직거래 포함 이력 존재"
+   ],
+   "region": "11560 대림동",
+   "exactAreas": [
+    49.01
+   ],
+   "baselineFloorMedian": 5.5,
+   "currentFloorMedian": 10,
+   "baselineDirectTradeCount": 1,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": true,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 49.0,
    "calculationVersion": "v1.1",
    "rank": 4
   },
@@ -342,6 +342,74 @@
    "rank": 8
   },
   {
+   "apartmentKey": "11350-150",
+   "aptSeq": "150",
+   "apartmentName": "청백3",
+   "sidoCode": "11",
+   "sggCode": "11350",
+   "areaGroup": 49.8,
+   "buildYear": 1998,
+   "referenceMonth": "202611",
+   "baselineMedian": 400000000.0,
+   "currentMedian": 445000000.0,
+   "riseAmount": 45000000,
+   "riseRate": 11.25,
+   "baselineTradeCount": 6,
+   "currentTradeCount": 2,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11350 월계동",
+   "exactAreas": [
+    49.77
+   ],
+   "baselineFloorMedian": 9.0,
+   "currentFloorMedian": 9.0,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 49.8,
+   "calculationVersion": "v1.1",
+   "rank": 9
+  },
+  {
+   "apartmentKey": "11470-150",
+   "aptSeq": "150",
+   "apartmentName": "푸른마을2",
+   "sidoCode": "11",
+   "sggCode": "11470",
+   "areaGroup": 59.9,
+   "buildYear": 2001,
+   "referenceMonth": "202611",
+   "baselineMedian": 645000000.0,
+   "currentMedian": 717500000.0,
+   "riseAmount": 72500000,
+   "riseRate": 11.24,
+   "baselineTradeCount": 2,
+   "currentTradeCount": 2,
+   "confidence": "low",
+   "warnings": [
+    "서로 다른 세부 전용면적 혼합",
+    "비교/기준 기간 거래량 모두 최소 조건(2건)"
+   ],
+   "region": "11470 신정동",
+   "exactAreas": [
+    59.85,
+    59.91
+   ],
+   "baselineFloorMedian": 1.5,
+   "currentFloorMedian": 2.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 59.9,
+   "calculationVersion": "v1.1",
+   "rank": 10
+  },
+  {
    "apartmentKey": "11545-23",
    "aptSeq": "23",
    "apartmentName": "금천현대",
@@ -371,7 +439,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 9
+   "rank": 11
   },
   {
    "apartmentKey": "11350-141",
@@ -403,7 +471,39 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 33.2,
    "calculationVersion": "v1.1",
-   "rank": 10
+   "rank": 12
+  },
+  {
+   "apartmentKey": "11530-80",
+   "aptSeq": "80",
+   "apartmentName": "삼환",
+   "sidoCode": "11",
+   "sggCode": "11530",
+   "areaGroup": 59.4,
+   "buildYear": 1995,
+   "referenceMonth": "202611",
+   "baselineMedian": 740000000,
+   "currentMedian": 820000000,
+   "riseAmount": 80000000,
+   "riseRate": 10.81,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 3,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11530 개봉동",
+   "exactAreas": [
+    59.4
+   ],
+   "baselineFloorMedian": 10,
+   "currentFloorMedian": 13,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 59.4,
+   "calculationVersion": "v1.1",
+   "rank": 13
   },
   {
    "apartmentKey": "11620-58",
@@ -437,39 +537,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 119.5,
    "calculationVersion": "v1.1",
-   "rank": 11
-  },
-  {
-   "apartmentKey": "11530-80",
-   "aptSeq": "80",
-   "apartmentName": "삼환",
-   "sidoCode": "11",
-   "sggCode": "11530",
-   "areaGroup": 59.4,
-   "buildYear": 1995,
-   "referenceMonth": "202611",
-   "baselineMedian": 740000000,
-   "currentMedian": 819000000.0,
-   "riseAmount": 79000000,
-   "riseRate": 10.68,
-   "baselineTradeCount": 3,
-   "currentTradeCount": 2,
-   "confidence": "medium",
-   "warnings": [],
-   "region": "11530 개봉동",
-   "exactAreas": [
-    59.4
-   ],
-   "baselineFloorMedian": 10,
-   "currentFloorMedian": 10.0,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 59.4,
-   "calculationVersion": "v1.1",
-   "rank": 12
+   "rank": 14
   },
   {
    "apartmentKey": "11350-40",
@@ -501,7 +569,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 32.4,
    "calculationVersion": "v1.1",
-   "rank": 13
+   "rank": 15
   },
   {
    "apartmentKey": "11470-139",
@@ -533,7 +601,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 14
+   "rank": 16
   },
   {
    "apartmentKey": "11290-41",
@@ -567,7 +635,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 52.9,
    "calculationVersion": "v1.1",
-   "rank": 15
+   "rank": 17
   },
   {
    "apartmentKey": "11530-153",
@@ -599,7 +667,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 16
+   "rank": 18
   },
   {
    "apartmentKey": "11350-6",
@@ -634,7 +702,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 17
+   "rank": 19
   },
   {
    "apartmentKey": "11350-114",
@@ -666,7 +734,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 44.9,
    "calculationVersion": "v1.1",
-   "rank": 18
+   "rank": 20
   },
   {
    "apartmentKey": "11350-36",
@@ -698,7 +766,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 32.4,
    "calculationVersion": "v1.1",
-   "rank": 19
+   "rank": 21
   },
   {
    "apartmentKey": "11380-100",
@@ -730,7 +798,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 20
+   "rank": 22
   },
   {
    "apartmentKey": "11530-102",
@@ -764,7 +832,41 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 113.4,
    "calculationVersion": "v1.1",
-   "rank": 21
+   "rank": 23
+  },
+  {
+   "apartmentKey": "11350-114",
+   "aptSeq": "114",
+   "apartmentName": "주공5",
+   "sidoCode": "11",
+   "sggCode": "11350",
+   "areaGroup": 58.5,
+   "buildYear": 1992,
+   "referenceMonth": "202611",
+   "baselineMedian": 823500000.0,
+   "currentMedian": 900000000,
+   "riseAmount": 76500000,
+   "riseRate": 9.29,
+   "baselineTradeCount": 4,
+   "currentTradeCount": 3,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "11350 중계동",
+   "exactAreas": [
+    58.46
+   ],
+   "baselineFloorMedian": 4.0,
+   "currentFloorMedian": 11,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 58.5,
+   "calculationVersion": "v1.1",
+   "rank": 24
   },
   {
    "apartmentKey": "11350-102",
@@ -798,7 +900,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 39.8,
    "calculationVersion": "v1.1",
-   "rank": 22
+   "rank": 25
   },
   {
    "apartmentKey": "11260-95",
@@ -832,7 +934,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 101.9,
    "calculationVersion": "v1.1",
-   "rank": 23
+   "rank": 26
   },
   {
    "apartmentKey": "11530-91",
@@ -864,75 +966,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 24
-  },
-  {
-   "apartmentKey": "11350-116",
-   "aptSeq": "116",
-   "apartmentName": "주공7",
-   "sidoCode": "11",
-   "sggCode": "11350",
-   "areaGroup": 44.1,
-   "buildYear": 1993,
-   "referenceMonth": "202611",
-   "baselineMedian": 441500000.0,
-   "currentMedian": 480000000,
-   "riseAmount": 38500000,
-   "riseRate": 8.72,
-   "baselineTradeCount": 6,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "11350 중계동",
-   "exactAreas": [
-    44.1
-   ],
-   "baselineFloorMedian": 4.0,
-   "currentFloorMedian": 9,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 44.1,
-   "calculationVersion": "v1.1",
-   "rank": 25
-  },
-  {
-   "apartmentKey": "11350-114",
-   "aptSeq": "114",
-   "apartmentName": "주공5",
-   "sidoCode": "11",
-   "sggCode": "11350",
-   "areaGroup": 58.5,
-   "buildYear": 1992,
-   "referenceMonth": "202611",
-   "baselineMedian": 823500000.0,
-   "currentMedian": 895000000.0,
-   "riseAmount": 71500000,
-   "riseRate": 8.68,
-   "baselineTradeCount": 4,
-   "currentTradeCount": 2,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "11350 중계동",
-   "exactAreas": [
-    58.46
-   ],
-   "baselineFloorMedian": 4.0,
-   "currentFloorMedian": 11.5,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 58.5,
-   "calculationVersion": "v1.1",
-   "rank": 26
+   "rank": 27
   },
   {
    "apartmentKey": "11320-25",
@@ -966,7 +1000,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 83.9,
    "calculationVersion": "v1.1",
-   "rank": 27
+   "rank": 28
   },
   {
    "apartmentKey": "11350-156",
@@ -1000,7 +1034,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 28
+   "rank": 29
   },
   {
    "apartmentKey": "11350-172",
@@ -1034,7 +1068,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 51.0,
    "calculationVersion": "v1.1",
-   "rank": 29
+   "rank": 30
   },
   {
    "apartmentKey": "11350-35",
@@ -1066,7 +1100,41 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 45.8,
    "calculationVersion": "v1.1",
-   "rank": 30
+   "rank": 31
+  },
+  {
+   "apartmentKey": "11350-116",
+   "aptSeq": "116",
+   "apartmentName": "주공7",
+   "sidoCode": "11",
+   "sggCode": "11350",
+   "areaGroup": 44.1,
+   "buildYear": 1993,
+   "referenceMonth": "202611",
+   "baselineMedian": 441500000.0,
+   "currentMedian": 477500000.0,
+   "riseAmount": 36000000,
+   "riseRate": 8.15,
+   "baselineTradeCount": 6,
+   "currentTradeCount": 4,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "11350 중계동",
+   "exactAreas": [
+    44.1
+   ],
+   "baselineFloorMedian": 4.0,
+   "currentFloorMedian": 6.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 44.1,
+   "calculationVersion": "v1.1",
+   "rank": 32
   },
   {
    "apartmentKey": "11380-24",
@@ -1100,7 +1168,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 31
+   "rank": 33
   },
   {
    "apartmentKey": "11740-30",
@@ -1134,7 +1202,41 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.2,
    "calculationVersion": "v1.1",
-   "rank": 32
+   "rank": 34
+  },
+  {
+   "apartmentKey": "11230-2",
+   "aptSeq": "2",
+   "apartmentName": "신동아",
+   "sidoCode": "11",
+   "sggCode": "11230",
+   "areaGroup": 49.7,
+   "buildYear": 1994,
+   "referenceMonth": "202611",
+   "baselineMedian": 800000000.0,
+   "currentMedian": 857500000.0,
+   "riseAmount": 57500000,
+   "riseRate": 7.19,
+   "baselineTradeCount": 2,
+   "currentTradeCount": 2,
+   "confidence": "low",
+   "warnings": [
+    "비교/기준 기간 거래량 모두 최소 조건(2건)"
+   ],
+   "region": "11230 용두동",
+   "exactAreas": [
+    49.68
+   ],
+   "baselineFloorMedian": 7.0,
+   "currentFloorMedian": 6.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 49.7,
+   "calculationVersion": "v1.1",
+   "rank": 35
   },
   {
    "apartmentKey": "11410-77",
@@ -1166,7 +1268,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 33
+   "rank": 36
   },
   {
    "apartmentKey": "11500-5419",
@@ -1200,7 +1302,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 115.0,
    "calculationVersion": "v1.1",
-   "rank": 34
+   "rank": 37
   },
   {
    "apartmentKey": "11350-5",
@@ -1232,7 +1334,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 35
+   "rank": 38
   },
   {
    "apartmentKey": "11320-53",
@@ -1264,7 +1366,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 36
+   "rank": 39
   },
   {
    "apartmentKey": "11350-182",
@@ -1298,7 +1400,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 49.6,
    "calculationVersion": "v1.1",
-   "rank": 37
+   "rank": 40
   },
   {
    "apartmentKey": "11230-19",
@@ -1332,7 +1434,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 35.5,
    "calculationVersion": "v1.1",
-   "rank": 38
+   "rank": 41
   },
   {
    "apartmentKey": "11260-92",
@@ -1366,7 +1468,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 39.8,
    "calculationVersion": "v1.1",
-   "rank": 39
+   "rank": 42
   },
   {
    "apartmentKey": "11650-5126",
@@ -1400,7 +1502,39 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 40
+   "rank": 43
+  },
+  {
+   "apartmentKey": "11305-13",
+   "aptSeq": "13",
+   "apartmentName": "벽산라이브파크",
+   "sidoCode": "11",
+   "sggCode": "11305",
+   "areaGroup": 59.7,
+   "buildYear": 2004,
+   "referenceMonth": "202611",
+   "baselineMedian": 675000000,
+   "currentMedian": 720000000.0,
+   "riseAmount": 45000000,
+   "riseRate": 6.67,
+   "baselineTradeCount": 7,
+   "currentTradeCount": 2,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11305 미아동",
+   "exactAreas": [
+    59.67
+   ],
+   "baselineFloorMedian": 11,
+   "currentFloorMedian": 8.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 59.7,
+   "calculationVersion": "v1.1",
+   "rank": 44
   },
   {
    "apartmentKey": "11620-43",
@@ -1435,7 +1569,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.2,
    "calculationVersion": "v1.1",
-   "rank": 41
+   "rank": 45
   },
   {
    "apartmentKey": "11740-4802",
@@ -1469,7 +1603,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 49.7,
    "calculationVersion": "v1.1",
-   "rank": 42
+   "rank": 46
   },
   {
    "apartmentKey": "11350-41",
@@ -1501,7 +1635,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.9,
    "calculationVersion": "v1.1",
-   "rank": 43
+   "rank": 47
   },
   {
    "apartmentKey": "11350-34",
@@ -1533,39 +1667,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 45.9,
    "calculationVersion": "v1.1",
-   "rank": 44
-  },
-  {
-   "apartmentKey": "11350-102",
-   "aptSeq": "102",
-   "apartmentName": "중계무지개",
-   "sidoCode": "11",
-   "sggCode": "11350",
-   "areaGroup": 40.0,
-   "buildYear": 1991,
-   "referenceMonth": "202611",
-   "baselineMedian": 545000000,
-   "currentMedian": 580000000,
-   "riseAmount": 35000000,
-   "riseRate": 6.42,
-   "baselineTradeCount": 9,
-   "currentTradeCount": 3,
-   "confidence": "medium",
-   "warnings": [],
-   "region": "11350 중계동",
-   "exactAreas": [
-    39.96
-   ],
-   "baselineFloorMedian": 9,
-   "currentFloorMedian": 8,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 40.0,
-   "calculationVersion": "v1.1",
-   "rank": 45
+   "rank": 48
   },
   {
    "apartmentKey": "11440-19",
@@ -1599,7 +1701,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 113.2,
    "calculationVersion": "v1.1",
-   "rank": 46
+   "rank": 49
   },
   {
    "apartmentKey": "11290-82",
@@ -1633,7 +1735,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.1,
    "calculationVersion": "v1.1",
-   "rank": 47
+   "rank": 50
   },
   {
    "apartmentKey": "11560-138",
@@ -1667,7 +1769,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 115.8,
    "calculationVersion": "v1.1",
-   "rank": 48
+   "rank": 51
   },
   {
    "apartmentKey": "11530-90",
@@ -1699,41 +1801,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 49
-  },
-  {
-   "apartmentKey": "11350-41",
-   "aptSeq": "41",
-   "apartmentName": "상계주공7(고층)",
-   "sidoCode": "11",
-   "sggCode": "11350",
-   "areaGroup": 45.9,
-   "buildYear": 1988,
-   "referenceMonth": "202611",
-   "baselineMedian": 640000000,
-   "currentMedian": 680000000,
-   "riseAmount": 40000000,
-   "riseRate": 6.25,
-   "baselineTradeCount": 9,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "직거래 포함 이력 존재"
-   ],
-   "region": "11350 상계동",
-   "exactAreas": [
-    45.9
-   ],
-   "baselineFloorMedian": 10.5,
-   "currentFloorMedian": 8,
-   "baselineDirectTradeCount": 1,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": true,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 45.9,
-   "calculationVersion": "v1.1",
-   "rank": 50
+   "rank": 52
   },
   {
    "apartmentKey": "11350-146",
@@ -1767,7 +1835,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 51
+   "rank": 53
   },
   {
    "apartmentKey": "11530-102",
@@ -1801,7 +1869,71 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 52
+   "rank": 54
+  },
+  {
+   "apartmentKey": "11290-20",
+   "aptSeq": "20",
+   "apartmentName": "한진(609-1)",
+   "sidoCode": "11",
+   "sggCode": "11290",
+   "areaGroup": 59.6,
+   "buildYear": 1998,
+   "referenceMonth": "202611",
+   "baselineMedian": 877500000.0,
+   "currentMedian": 930000000.0,
+   "riseAmount": 52500000,
+   "riseRate": 5.98,
+   "baselineTradeCount": 10,
+   "currentTradeCount": 4,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11290 돈암동",
+   "exactAreas": [
+    59.58
+   ],
+   "baselineFloorMedian": 8.0,
+   "currentFloorMedian": 12.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 59.6,
+   "calculationVersion": "v1.1",
+   "rank": 55
+  },
+  {
+   "apartmentKey": "11350-102",
+   "aptSeq": "102",
+   "apartmentName": "중계무지개",
+   "sidoCode": "11",
+   "sggCode": "11350",
+   "areaGroup": 40.0,
+   "buildYear": 1991,
+   "referenceMonth": "202611",
+   "baselineMedian": 545000000,
+   "currentMedian": 577500000.0,
+   "riseAmount": 32500000,
+   "riseRate": 5.96,
+   "baselineTradeCount": 9,
+   "currentTradeCount": 4,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11350 중계동",
+   "exactAreas": [
+    39.96
+   ],
+   "baselineFloorMedian": 9,
+   "currentFloorMedian": 6.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 40.0,
+   "calculationVersion": "v1.1",
+   "rank": 56
   },
   {
    "apartmentKey": "11545-39",
@@ -1835,7 +1967,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 114.8,
    "calculationVersion": "v1.1",
-   "rank": 53
+   "rank": 57
   },
   {
    "apartmentKey": "11620-4347",
@@ -1872,7 +2004,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 54
+   "rank": 58
   },
   {
    "apartmentKey": "11620-4349",
@@ -1904,7 +2036,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 55
+   "rank": 59
   },
   {
    "apartmentKey": "11500-192",
@@ -1936,7 +2068,41 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 51.0,
    "calculationVersion": "v1.1",
-   "rank": 56
+   "rank": 60
+  },
+  {
+   "apartmentKey": "11350-43",
+   "aptSeq": "43",
+   "apartmentName": "상계주공9(고층)",
+   "sidoCode": "11",
+   "sggCode": "11350",
+   "areaGroup": 45.9,
+   "buildYear": 1988,
+   "referenceMonth": "202611",
+   "baselineMedian": 520000000,
+   "currentMedian": 550000000,
+   "riseAmount": 30000000,
+   "riseRate": 5.77,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 5,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "11350 상계동",
+   "exactAreas": [
+    45.9
+   ],
+   "baselineFloorMedian": 3,
+   "currentFloorMedian": 7,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 45.9,
+   "calculationVersion": "v1.1",
+   "rank": 61
   },
   {
    "apartmentKey": "11380-51",
@@ -1970,7 +2136,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.4,
    "calculationVersion": "v1.1",
-   "rank": 57
+   "rank": 62
   },
   {
    "apartmentKey": "11350-3",
@@ -2002,7 +2168,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 58
+   "rank": 63
   },
   {
    "apartmentKey": "11710-164",
@@ -2034,7 +2200,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 82.5,
    "calculationVersion": "v1.1",
-   "rank": 59
+   "rank": 64
   },
   {
    "apartmentKey": "11545-2",
@@ -2068,7 +2234,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 60
+   "rank": 65
   },
   {
    "apartmentKey": "11380-105",
@@ -2102,7 +2268,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 61
+   "rank": 66
   },
   {
    "apartmentKey": "11740-39",
@@ -2134,7 +2300,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.8,
    "calculationVersion": "v1.1",
-   "rank": 62
+   "rank": 67
   },
   {
    "apartmentKey": "11140-28",
@@ -2168,7 +2334,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 63
+   "rank": 68
   },
   {
    "apartmentKey": "11740-3",
@@ -2200,7 +2366,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 64
+   "rank": 69
   },
   {
    "apartmentKey": "11260-92",
@@ -2232,7 +2398,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 49.8,
    "calculationVersion": "v1.1",
-   "rank": 65
+   "rank": 70
   },
   {
    "apartmentKey": "11380-10719",
@@ -2266,7 +2432,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 66
+   "rank": 71
   },
   {
    "apartmentKey": "11350-2302",
@@ -2302,7 +2468,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 67
+   "rank": 72
   },
   {
    "apartmentKey": "11530-89",
@@ -2336,7 +2502,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.6,
    "calculationVersion": "v1.1",
-   "rank": 68
+   "rank": 73
   },
   {
    "apartmentKey": "11545-22",
@@ -2368,7 +2534,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 89.5,
    "calculationVersion": "v1.1",
-   "rank": 69
+   "rank": 74
   },
   {
    "apartmentKey": "11290-82",
@@ -2400,7 +2566,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 70
+   "rank": 75
   },
   {
    "apartmentKey": "11710-8245",
@@ -2435,7 +2601,39 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 71
+   "rank": 76
+  },
+  {
+   "apartmentKey": "11290-17",
+   "aptSeq": "17",
+   "apartmentName": "돈암동삼성",
+   "sidoCode": "11",
+   "sggCode": "11290",
+   "areaGroup": 59.4,
+   "buildYear": 1999,
+   "referenceMonth": "202611",
+   "baselineMedian": 925000000.0,
+   "currentMedian": 967500000,
+   "riseAmount": 42500000,
+   "riseRate": 4.59,
+   "baselineTradeCount": 2,
+   "currentTradeCount": 3,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11290 돈암동",
+   "exactAreas": [
+    59.4
+   ],
+   "baselineFloorMedian": 11.5,
+   "currentFloorMedian": 9,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 59.4,
+   "calculationVersion": "v1.1",
+   "rank": 77
   },
   {
    "apartmentKey": "11380-10719",
@@ -2467,39 +2665,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 72
-  },
-  {
-   "apartmentKey": "11290-3510",
-   "aptSeq": "3510",
-   "apartmentName": "정릉e-편한세상",
-   "sidoCode": "11",
-   "sggCode": "11290",
-   "areaGroup": 59.8,
-   "buildYear": 2006,
-   "referenceMonth": "202611",
-   "baselineMedian": 766500000.0,
-   "currentMedian": 800000000,
-   "riseAmount": 33500000,
-   "riseRate": 4.37,
-   "baselineTradeCount": 6,
-   "currentTradeCount": 3,
-   "confidence": "medium",
-   "warnings": [],
-   "region": "11290 정릉동",
-   "exactAreas": [
-    59.77
-   ],
-   "baselineFloorMedian": 12.0,
-   "currentFloorMedian": 10,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 59.8,
-   "calculationVersion": "v1.1",
-   "rank": 73
+   "rank": 78
   },
   {
    "apartmentKey": "11350-183",
@@ -2531,7 +2697,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 74
+   "rank": 79
   },
   {
    "apartmentKey": "11500-53",
@@ -2563,39 +2729,73 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 37.7,
    "calculationVersion": "v1.1",
-   "rank": 75
+   "rank": 80
   },
   {
-   "apartmentKey": "11350-40",
-   "aptSeq": "40",
-   "apartmentName": "상계주공6(고층)",
+   "apartmentKey": "11290-20",
+   "aptSeq": "20",
+   "apartmentName": "한진(609-1)",
    "sidoCode": "11",
-   "sggCode": "11350",
-   "areaGroup": 58.0,
-   "buildYear": 1988,
+   "sggCode": "11290",
+   "areaGroup": 84.9,
+   "buildYear": 1998,
    "referenceMonth": "202611",
-   "baselineMedian": 810000000,
-   "currentMedian": 845000000.0,
-   "riseAmount": 35000000,
-   "riseRate": 4.32,
-   "baselineTradeCount": 11,
-   "currentTradeCount": 2,
+   "baselineMedian": 1000000000,
+   "currentMedian": 1042500000.0,
+   "riseAmount": 42500000,
+   "riseRate": 4.25,
+   "baselineTradeCount": 7,
+   "currentTradeCount": 4,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "11290 돈암동",
+   "exactAreas": [
+    84.87
+   ],
+   "baselineFloorMedian": 6,
+   "currentFloorMedian": 15.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.9,
+   "calculationVersion": "v1.1",
+   "rank": 81
+  },
+  {
+   "apartmentKey": "11290-3510",
+   "aptSeq": "3510",
+   "apartmentName": "정릉e-편한세상",
+   "sidoCode": "11",
+   "sggCode": "11290",
+   "areaGroup": 59.8,
+   "buildYear": 2006,
+   "referenceMonth": "202611",
+   "baselineMedian": 766500000.0,
+   "currentMedian": 799000000.0,
+   "riseAmount": 32500000,
+   "riseRate": 4.24,
+   "baselineTradeCount": 6,
+   "currentTradeCount": 4,
    "confidence": "medium",
    "warnings": [],
-   "region": "11350 상계동",
+   "region": "11290 정릉동",
    "exactAreas": [
-    58.01
+    59.77
    ],
-   "baselineFloorMedian": 8,
-   "currentFloorMedian": 11.5,
+   "baselineFloorMedian": 12.0,
+   "currentFloorMedian": 11.0,
    "baselineDirectTradeCount": 0,
    "currentDirectTradeCount": 0,
    "floorMixWarning": false,
    "directTradeWarning": false,
    "compositionWarning": false,
-   "exclusiveAreaGroup": 58.0,
+   "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 76
+   "rank": 82
   },
   {
    "apartmentKey": "11200-18",
@@ -2627,7 +2827,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 77
+   "rank": 83
   },
   {
    "apartmentKey": "11410-4856",
@@ -2659,7 +2859,39 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 78
+   "rank": 84
+  },
+  {
+   "apartmentKey": "11290-5098",
+   "aptSeq": "5098",
+   "apartmentName": "보문리슈빌하우트",
+   "sidoCode": "11",
+   "sggCode": "11290",
+   "areaGroup": 59.8,
+   "buildYear": 2022,
+   "referenceMonth": "202611",
+   "baselineMedian": 1387500000.0,
+   "currentMedian": 1445000000,
+   "riseAmount": 57500000,
+   "riseRate": 4.14,
+   "baselineTradeCount": 2,
+   "currentTradeCount": 3,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11290 보문동1가",
+   "exactAreas": [
+    59.7918
+   ],
+   "baselineFloorMedian": 9.5,
+   "currentFloorMedian": 11,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 59.8,
+   "calculationVersion": "v1.1",
+   "rank": 85
   },
   {
    "apartmentKey": "11500-61",
@@ -2691,39 +2923,41 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 79
+   "rank": 86
   },
   {
-   "apartmentKey": "11500-146",
-   "aptSeq": "146",
-   "apartmentName": "강변",
+   "apartmentKey": "11710-133",
+   "aptSeq": "133",
+   "apartmentName": "거여1단지",
    "sidoCode": "11",
-   "sggCode": "11500",
-   "areaGroup": 49.5,
-   "buildYear": 1992,
+   "sggCode": "11710",
+   "areaGroup": 39.6,
+   "buildYear": 1997,
    "referenceMonth": "202611",
-   "baselineMedian": 1088000000,
-   "currentMedian": 1132500000.0,
-   "riseAmount": 44500000,
-   "riseRate": 4.09,
-   "baselineTradeCount": 5,
+   "baselineMedian": 988750000.0,
+   "currentMedian": 1029000000.0,
+   "riseAmount": 40250000,
+   "riseRate": 4.07,
+   "baselineTradeCount": 6,
    "currentTradeCount": 2,
-   "confidence": "medium",
-   "warnings": [],
-   "region": "11500 가양동",
-   "exactAreas": [
-    49.5
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
    ],
-   "baselineFloorMedian": 8,
-   "currentFloorMedian": 14.0,
+   "region": "11710 거여동",
+   "exactAreas": [
+    39.6
+   ],
+   "baselineFloorMedian": 7.0,
+   "currentFloorMedian": 5.0,
    "baselineDirectTradeCount": 0,
    "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
+   "floorMixWarning": true,
    "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 49.5,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 39.6,
    "calculationVersion": "v1.1",
-   "rank": 80
+   "rank": 87
   },
   {
    "apartmentKey": "11500-150",
@@ -2755,7 +2989,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 39.6,
    "calculationVersion": "v1.1",
-   "rank": 81
+   "rank": 88
   },
   {
    "apartmentKey": "11530-90",
@@ -2789,7 +3023,39 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 82
+   "rank": 89
+  },
+  {
+   "apartmentKey": "11500-56",
+   "aptSeq": "56",
+   "apartmentName": "주공5",
+   "sidoCode": "11",
+   "sggCode": "11500",
+   "areaGroup": 58.1,
+   "buildYear": 1995,
+   "referenceMonth": "202611",
+   "baselineMedian": 1090000000,
+   "currentMedian": 1134000000.0,
+   "riseAmount": 44000000,
+   "riseRate": 4.04,
+   "baselineTradeCount": 5,
+   "currentTradeCount": 4,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11500 등촌동",
+   "exactAreas": [
+    58.14
+   ],
+   "baselineFloorMedian": 6,
+   "currentFloorMedian": 12.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 58.1,
+   "calculationVersion": "v1.1",
+   "rank": 90
   },
   {
    "apartmentKey": "11620-95",
@@ -2824,7 +3090,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 83
+   "rank": 91
   },
   {
    "apartmentKey": "11230-20",
@@ -2858,7 +3124,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.7,
    "calculationVersion": "v1.1",
-   "rank": 84
+   "rank": 92
   },
   {
    "apartmentKey": "11380-8922",
@@ -2870,11 +3136,11 @@
    "buildYear": 2011,
    "referenceMonth": "202611",
    "baselineMedian": 1107500000.0,
-   "currentMedian": 1150000000.0,
+   "currentMedian": 1150000000,
    "riseAmount": 42500000,
    "riseRate": 3.84,
    "baselineTradeCount": 4,
-   "currentTradeCount": 2,
+   "currentTradeCount": 5,
    "confidence": "low",
    "warnings": [
     "층수 차이(8층 이상 또는 구간 차이)"
@@ -2884,7 +3150,7 @@
     59.981
    ],
    "baselineFloorMedian": 3.0,
-   "currentFloorMedian": 10.0,
+   "currentFloorMedian": 10,
    "baselineDirectTradeCount": 0,
    "currentDirectTradeCount": 0,
    "floorMixWarning": true,
@@ -2892,7 +3158,39 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 85
+   "rank": 93
+  },
+  {
+   "apartmentKey": "11410-4947",
+   "aptSeq": "4947",
+   "apartmentName": "힐스테이트홍은포레스트",
+   "sidoCode": "11",
+   "sggCode": "11410",
+   "areaGroup": 59.8,
+   "buildYear": 2023,
+   "referenceMonth": "202611",
+   "baselineMedian": 1045000000.0,
+   "currentMedian": 1085000000.0,
+   "riseAmount": 40000000,
+   "riseRate": 3.83,
+   "baselineTradeCount": 8,
+   "currentTradeCount": 4,
+   "confidence": "medium",
+   "warnings": [],
+   "region": "11410 홍은동",
+   "exactAreas": [
+    59.84
+   ],
+   "baselineFloorMedian": 11.0,
+   "currentFloorMedian": 6.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": false,
+   "directTradeWarning": false,
+   "compositionWarning": false,
+   "exclusiveAreaGroup": 59.8,
+   "calculationVersion": "v1.1",
+   "rank": 94
   },
   {
    "apartmentKey": "11290-88",
@@ -2924,7 +3222,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 86
+   "rank": 95
   },
   {
    "apartmentKey": "11740-4743",
@@ -2956,7 +3254,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 87
+   "rank": 96
   },
   {
    "apartmentKey": "11260-36",
@@ -2988,7 +3286,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 68.1,
    "calculationVersion": "v1.1",
-   "rank": 88
+   "rank": 97
   },
   {
    "apartmentKey": "11320-112",
@@ -3020,41 +3318,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 85.0,
    "calculationVersion": "v1.1",
-   "rank": 89
-  },
-  {
-   "apartmentKey": "11290-20",
-   "aptSeq": "20",
-   "apartmentName": "한진(609-1)",
-   "sidoCode": "11",
-   "sggCode": "11290",
-   "areaGroup": 59.6,
-   "buildYear": 1998,
-   "referenceMonth": "202611",
-   "baselineMedian": 877500000.0,
-   "currentMedian": 910000000,
-   "riseAmount": 32500000,
-   "riseRate": 3.7,
-   "baselineTradeCount": 10,
-   "currentTradeCount": 3,
-   "confidence": "low",
-   "warnings": [
-    "층수 차이(8층 이상 또는 구간 차이)"
-   ],
-   "region": "11290 돈암동",
-   "exactAreas": [
-    59.58
-   ],
-   "baselineFloorMedian": 8.0,
-   "currentFloorMedian": 17,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": true,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 59.6,
-   "calculationVersion": "v1.1",
-   "rank": 90
+   "rank": 98
   },
   {
    "apartmentKey": "11305-6",
@@ -3089,7 +3353,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 91
+   "rank": 99
   },
   {
    "apartmentKey": "11410-4085",
@@ -3121,7 +3385,41 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 92
+   "rank": 100
+  },
+  {
+   "apartmentKey": "11350-91",
+   "aptSeq": "91",
+   "apartmentName": "금호타운(583)",
+   "sidoCode": "11",
+   "sggCode": "11350",
+   "areaGroup": 85.0,
+   "buildYear": 1997,
+   "referenceMonth": "202611",
+   "baselineMedian": 830000000,
+   "currentMedian": 860000000.0,
+   "riseAmount": 30000000,
+   "riseRate": 3.61,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 2,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "11350 중계동",
+   "exactAreas": [
+    84.98
+   ],
+   "baselineFloorMedian": 10,
+   "currentFloorMedian": 2.5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 85.0,
+   "calculationVersion": "v1.1",
+   "rank": 101
   },
   {
    "apartmentKey": "11200-2980",
@@ -3153,39 +3451,7 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 59.2,
    "calculationVersion": "v1.1",
-   "rank": 93
-  },
-  {
-   "apartmentKey": "11500-56",
-   "aptSeq": "56",
-   "apartmentName": "주공5",
-   "sidoCode": "11",
-   "sggCode": "11500",
-   "areaGroup": 58.1,
-   "buildYear": 1995,
-   "referenceMonth": "202611",
-   "baselineMedian": 1090000000,
-   "currentMedian": 1128000000,
-   "riseAmount": 38000000,
-   "riseRate": 3.49,
-   "baselineTradeCount": 5,
-   "currentTradeCount": 3,
-   "confidence": "medium",
-   "warnings": [],
-   "region": "11500 등촌동",
-   "exactAreas": [
-    58.14
-   ],
-   "baselineFloorMedian": 6,
-   "currentFloorMedian": 13,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": false,
-   "exclusiveAreaGroup": 58.1,
-   "calculationVersion": "v1.1",
-   "rank": 94
+   "rank": 102
   },
   {
    "apartmentKey": "11200-3114",
@@ -3220,41 +3486,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.9,
    "calculationVersion": "v1.1",
-   "rank": 95
-  },
-  {
-   "apartmentKey": "11680-280",
-   "aptSeq": "280",
-   "apartmentName": "성원대치2단지아파트",
-   "sidoCode": "11",
-   "sggCode": "11680",
-   "areaGroup": 39.5,
-   "buildYear": 1992,
-   "referenceMonth": "202611",
-   "baselineMedian": 1685000000.0,
-   "currentMedian": 1740000000.0,
-   "riseAmount": 55000000,
-   "riseRate": 3.26,
-   "baselineTradeCount": 2,
-   "currentTradeCount": 2,
-   "confidence": "low",
-   "warnings": [
-    "비교/기준 기간 거래량 모두 최소 조건(2건)"
-   ],
-   "region": "11680 개포동",
-   "exactAreas": [
-    39.53
-   ],
-   "baselineFloorMedian": 8.0,
-   "currentFloorMedian": 14.0,
-   "baselineDirectTradeCount": 0,
-   "currentDirectTradeCount": 0,
-   "floorMixWarning": false,
-   "directTradeWarning": false,
-   "compositionWarning": true,
-   "exclusiveAreaGroup": 39.5,
-   "calculationVersion": "v1.1",
-   "rank": 96
+   "rank": 103
   },
   {
    "apartmentKey": "11290-56",
@@ -3266,11 +3498,11 @@
    "buildYear": 2003,
    "referenceMonth": "202611",
    "baselineMedian": 1120000000,
-   "currentMedian": 1155000000,
-   "riseAmount": 35000000,
-   "riseRate": 3.12,
+   "currentMedian": 1157500000.0,
+   "riseAmount": 37500000,
+   "riseRate": 3.35,
    "baselineTradeCount": 3,
-   "currentTradeCount": 3,
+   "currentTradeCount": 4,
    "confidence": "low",
    "warnings": [
     "층수 차이(8층 이상 또는 구간 차이)"
@@ -3280,7 +3512,7 @@
     59.998
    ],
    "baselineFloorMedian": 17,
-   "currentFloorMedian": 8,
+   "currentFloorMedian": 9.5,
    "baselineDirectTradeCount": 0,
    "currentDirectTradeCount": 0,
    "floorMixWarning": true,
@@ -3288,7 +3520,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 60.0,
    "calculationVersion": "v1.1",
-   "rank": 97
+   "rank": 104
   },
   {
    "apartmentKey": "11350-88",
@@ -3320,7 +3552,41 @@
    "compositionWarning": false,
    "exclusiveAreaGroup": 84.9,
    "calculationVersion": "v1.1",
-   "rank": 98
+   "rank": 105
+  },
+  {
+   "apartmentKey": "11230-2",
+   "aptSeq": "2",
+   "apartmentName": "신동아",
+   "sidoCode": "11",
+   "sggCode": "11230",
+   "areaGroup": 84.6,
+   "buildYear": 1994,
+   "referenceMonth": "202611",
+   "baselineMedian": 1140000000,
+   "currentMedian": 1175000000,
+   "riseAmount": 35000000,
+   "riseRate": 3.07,
+   "baselineTradeCount": 3,
+   "currentTradeCount": 3,
+   "confidence": "low",
+   "warnings": [
+    "층수 차이(8층 이상 또는 구간 차이)"
+   ],
+   "region": "11230 용두동",
+   "exactAreas": [
+    84.63
+   ],
+   "baselineFloorMedian": 13,
+   "currentFloorMedian": 5,
+   "baselineDirectTradeCount": 0,
+   "currentDirectTradeCount": 0,
+   "floorMixWarning": true,
+   "directTradeWarning": false,
+   "compositionWarning": true,
+   "exclusiveAreaGroup": 84.6,
+   "calculationVersion": "v1.1",
+   "rank": 106
   },
   {
    "apartmentKey": "11290-4173",
@@ -3354,7 +3620,7 @@
    "compositionWarning": true,
    "exclusiveAreaGroup": 59.8,
    "calculationVersion": "v1.1",
-   "rank": 99
+   "rank": 107
   }
  ]
 }
